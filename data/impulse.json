@@ -1,6 +1,78 @@
 {
- "updated": "2026-11-28T04:08:46+00:00",
+ "updated": "2026-11-29T04:07:50+00:00",
  "items": [
+  {
+   "id": "drive-20261129-1",
+   "date": "2026-11-29",
+   "herkunft": "drive",
+   "reihe": {
+    "buch": "Neu in Führung",
+    "teil": 3,
+    "von": 11
+   },
+   "titel": "Sieben Stolpersteine am Anfang – und wie man sie umgeht",
+   "quelle": {
+    "name": "Verena Voll – Neu in Führung: Praxisleitfaden für angehende Führungskräfte (bookboon, 2019), Kapitel 2",
+    "url": ""
+   },
+   "sprache": "de",
+   "kernaussage": "Die typischen Fehler neuer Führungskräfte sind vorhersehbar: ohne Kennenlernen loslegen, Führung nebenbei erledigen, Aufgaben zurücknehmen, Lieblinge bevorzugen, auf Ablehnung gereizt reagieren, zu schnell verändern und sich bei Distanz zurückziehen. Wer sie kennt, kann das Gegenteil planen.",
+   "deutsch": "> **„Machen Sie aus den ersten Stolpersteinen erfolgreiche Meilensteine, indem Sie bewusst planen, wie Sie in welchen Situationen agieren möchten.“** – Verena Voll\n\n## 🔗 Anschluss an Teil 2\nIn Teil 2 ging es darum, Erwartungen zu klären. Kapitel 2 beschreibt sieben Situationen, die fast jede neue Führungskraft erlebt – jeweils mit ungünstigem und empfehlenswertem Verhalten.\n\n## 🪨 Die sieben Stolpersteine\n**1. Die ersten Tage.**\n- *Ungünstig:* sofort mit Fachaufgaben loslegen und auf ein Kennenlernen verzichten („Das spielt sich schon ein“).\n- *Besser:* Zeit für ein Kennenlernen in entspannter Atmosphäre einplanen. **Beispiel Herr Y:** Wenige Tage vor seinem Start lernte er sein Team in einer lockeren Runde kennen. Jeder stellte sich kurz vor und erzählte zwei Erlebnisse der letzten Jahre – ein schönes und ein herausforderndes. Er begann selbst und setzte damit den Rahmen; ausführliche Einzelgespräche kündigte er für die ersten Tage an. Es wurde viel gelacht.\n- Die eigene Vorstellung vorher überlegen und üben – sie ist der erste Eindruck.\n- **Wer im eigenen Unternehmen aufsteigt,** plant eine Teamrunde zur neuen Rolle: was erwartet wird, welche Aufgaben neu sind, was bleibt, und wie man die Rolle selbst sieht. Bei bekannten Kollegen besser nur nach dem schönsten Erlebnis fragen – Belastendes sagt man einem Neuen leichter als einem früheren Kollegen.\n\n**2. Zu wenig Zeit für Führung.**\n- *Ungünstig:* die Rahmenbedingungen hinnehmen und versuchen, alles irgendwie unterzubringen.\n- *Besser:* Aufgaben und Zeitbedarf aufschreiben, wichtige Führungsaufgaben ergänzen, prüfen, welche Fachaufgaben man abgeben kann, und mit dem Vorgesetzten sprechen – mit dem Nutzen als Argument: Stärken fördern, Zusammenarbeit verbessern, Leute halten. Wer neu im Unternehmen ist, wartet einige Wochen, bis der echte Aufwand klar ist.\n\n**3. Teammitglieder geben Aufgaben zurück.**\n- *Ungünstig:* sich aus Wunsch nach Anerkennung immer wieder einspannen lassen.\n- *Besser:* nach dem Grund fragen und helfen, es selbst zu schaffen – notfalls die Aufgabe einmal im Beisein der Person erledigen, damit sie es danach kann. Bei fehlender Zeit auch „Nein“ sagen. Ausnahmen bei Engpässen sind in Ordnung, aber als Ausnahme erkennbar.\n\n**4. Mitarbeitende, die einem besonders zugetan sind.**\n- *Ungünstig:* sich geschmeichelt fühlen, sie unbewusst bevorzugen und öfter um Rat fragen.\n- *Besser:* keine Clique bilden; alle gleich behandeln, loben und einbeziehen.\n\n**5. Mitarbeitende, die die Rolle nicht akzeptieren.**\n- *Ungünstig:* Gefühle unterstellen, ohne zu prüfen; gereizt reagieren oder sich zurückziehen.\n- *Besser:* genau beobachten, das Gespräch suchen, nachfragen, wie der andere die Rolle sieht, die Wirkung des Verhaltens schildern und sagen, was man sich wünscht. **Formulierung aus dem Buch:** „Mir ist letzte Woche ein paar Mal aufgefallen, dass du die Augen verdreht hast, als ich dir eine Aufgabe gegeben habe – zum Beispiel heute beim Monatsbericht. Das irritiert mich, weil mir ein wertschätzender Umgang wichtig ist. Was sagst du dazu? Können wir uns darauf einigen, dass künftig …“\n\n**6. Veränderungen und Verbesserungen.**\n- *Ungünstig:* Schwachstellen sehen und sofort viele Änderungen einleiten, ohne das Team mitzunehmen.\n- *Besser:* zuerst Beziehungen aufbauen und Veränderungen langsam angehen. Sätze wie „Das haben wir schon immer so gemacht“ haben Gründe: Veränderung bedeutet Unsicherheit und oft Mehrarbeit, und manche Abläufe haben Kollegen mühsam entwickelt. Nach den Beweggründen fragen, Bedenken ernst nehmen, Prioritäten und realistische Termine mit Puffer setzen, das Team von Anfang an beteiligen.\n\n**7. Gefühl der Isolation.**\n- *Ungünstig:* sich ebenfalls distanzieren oder auf Konfrontation gehen.\n- *Besser:* den Abstand als natürlichen Prozess sehen – das Misstrauen gilt der Rolle, nicht der Person. Offen auf andere zugehen, mit Mitbewerbern um die Stelle zeitnah sprechen, ein Netzwerk mit anderen Führungskräften aufbauen und den Dingen Zeit geben.",
+   "modul": "uebergang",
+   "bezug_ih": "- **Stolperstein 6 in der Instandhaltung:** Als erfahrener Oberbau-Mann wirst du in Hagen Schwachstellen schnell sehen. Voll und De Micheli raten übereinstimmend: in den ersten Wochen sammeln, nicht ändern. Ausnahme ist alles, was die Sicherheit betrifft – das sprichst du sofort an.\n- **Stolperstein 2 gleich zu Beginn klären:** Wenn Tagesgeschäft und Störungen deine Zeit fressen, bleibt Führung liegen. Sprich im Erwartungsgespräch mit der Netzleitung (Teil 2) an, welche Fachaufgaben du abgeben kannst.\n- **Kennenlernrunde nach Herrn Y:** Für Hagen passt eine kurze Runde mit zwei Erlebnissen pro Person – vorausgesetzt, du beginnst selbst und hältst sie freiwillig. Bei Schichtbetrieb mehrere kleine Runden statt einer großen.\n- **Stolperstein 5 und Frerichs:** Die Formulierung aus dem Buch folgt dem Muster Beobachtung, Wirkung, Wunsch, Frage – dasselbe, das Frerichs (Teil 10 der Sandwich-Reihe) und später Voll selbst in ihren sieben Feedbackschritten empfehlen.\n- **Einordnung:** Die sieben Situationen sind Erfahrungswissen aus Beratung und Coaching und decken sich mit der Literatur zum Führungsstart, etwa De Michelis „Axt im Walde“ als Gegenbild zu Stolperstein 6. Für Stolperstein 7 gilt: Das Netzwerk zu anderen Leitern Instandhaltung ist bei der DB auch fachlich wertvoll, nicht nur gegen das Alleinsein.",
+   "frage": "Bei welchem der sieben Stolpersteine bin ich nach meiner bisherigen Erfahrung am anfälligsten?",
+   "experiment": "**Stolperstein-Plan für die ersten 30 Tage.**\n1. Lies die sieben Stolpersteine und markiere die zwei, die dich am ehesten treffen werden.\n2. Schreib für beide auf: Woran merke ich, dass ich gerade hineintrete?\n3. Lege für jeden eine konkrete Gegenmaßnahme fest – etwa „Keine Änderung an Abläufen vor Woche 6 ohne Rücksprache mit dem Team“.\n4. Bitte eine Vertrauensperson, dich nach 30 Tagen genau danach zu fragen.",
+   "karten": [
+    {
+     "frage": "Wie gestaltete Herr Y in Volls Beispiel das erste Kennenlernen mit seinem Team?",
+     "antwort": "In einer lockeren Runde vor seinem Start stellte sich jeder kurz vor und erzählte ein schönes und ein herausforderndes Erlebnis der letzten Jahre; er begann selbst und kündigte Einzelgespräche an."
+    },
+    {
+     "frage": "Was rät Voll, wenn Mitarbeitende Aufgaben an die neue Führungskraft zurückgeben?",
+     "antwort": "Nach dem Grund fragen, helfen, es selbst zu schaffen – notfalls einmal gemeinsam erledigen – und bei fehlender Zeit auch Nein sagen."
+    },
+    {
+     "frage": "Wie soll man laut Voll auf das Gefühl der Isolation am Anfang reagieren?",
+     "antwort": "Es als natürlichen Prozess sehen – das Misstrauen gilt der Rolle, nicht der Person –, offen auf andere zugehen, mit Mitbewerbern sprechen und ein Netzwerk mit anderen Führungskräften aufbauen."
+    }
+   ]
+  },
+  {
+   "id": "drive-20261129-2",
+   "date": "2026-11-29",
+   "herkunft": "drive",
+   "reihe": {
+    "buch": "Werteorientierte Führung",
+    "teil": 2,
+    "von": 6
+   },
+   "titel": "Werte einführen in acht Schritten",
+   "quelle": {
+    "name": "Andreas Welther – Werteorientierte Führung (bookboon, 2020), Kapitel 3",
+    "url": ""
+   },
+   "sprache": "de",
+   "kernaussage": "Werte verankert man nicht mit einem Workshop, sondern mit einem Projekt in acht Schritten: von klaren Zielen über die Messung der Ausgangskultur, fünf bis zehn kurz benannte Werte und eine wertige Darstellung bis zu Schulungen, einer Ansprechperson, Prüfung im Qualitätsmanagement und regelmäßiger Wiederholungsmessung. Grundvoraussetzung: Die Spitze lebt die Werte zuerst.",
+   "deutsch": "> **„Nur wenn durch Wort und Tat deutlich wird, dass kein erfolgreicher Weg im Unternehmen an den Werten vorbeiführt, werden die Werte auch ernstgenommen.“** – Andreas Welther\n\n## 🔗 Anschluss an Teil 1\nIn Teil 1 ging es darum, was Werte leisten sollen. Kapitel 3 beschreibt, wie man sie einführt – als Projekt mit acht Bausteinen, die sich in Welthers Praxis bewährt haben.\n\n## 🔝 Die Grundvoraussetzung\nDie oberste Führungsebene muss das Konzept angenommen haben und es konsequent leben. Spätestens im mittleren Management entstehen Zweifel – etwa bei einer aufstrebenden Führungskraft, die bisher mit Ellenbogen Karriere gemacht hat und nun „Fairness“ und „Teamorientierung“ leben soll. Ist der Führungskreis uneinig, spaltet sich das Unternehmen. Deshalb wird **von oben nach unten** eingeführt – schnell in wenigen Wochen oder langsam, indem die Spitze zuerst monatelang vorlebt. Die Werte gelten dabei sofort für alle, auch gegenüber denen, die noch nicht geschult sind.\n\n## 🧱 Die acht Schritte\n**1. Projektziele definieren.** Bei keinem Thema erlebte Welther so unterschiedliche Erwartungen wie bei Werten. Die Leitung formuliert ihre Ziele; dann wird geprüft, ob sie realistisch sind, und wo möglich werden sie beziffert und terminiert.\n\n**2. Die aktuelle Kultur messen.** Nur wer den Ausgangspunkt kennt, erkennt Fortschritt. Welther setzt dafür eine Software ein (Teil 3).\n\n**3. Werte formulieren.** Gesucht sind **fünf bis zehn Werte**, die die gewünschte Kultur beschreiben – weniger reichen nicht, deutlich mehr sind nicht lebbar. Ein vorhandenes Leitbild kann die Basis sein. Wichtig: Die Werte stehen als **einzelne Begriffe** da, als Substantiv oder Adjektiv, damit man sich in angespannten Situationen schnell darauf berufen kann – nicht versteckt in einem schönen Text. Wer sie erarbeitet – Inhaber allein, Führungskreis oder alle Beschäftigten –, entscheidet jede Organisation selbst; entscheidend sind Akzeptanz und ein effizientes Verfahren.\n\n**4. Darstellung und Präsentation.** Die Werte sollen präsent und **wertig** dargestellt sein. Welthers Beispiel: Ein Dienstleister verteilte die Werte feierlich auf hochwertigen Plastikkarten im Kreditkartenformat. Jahre später waren daraus selbst gedruckte, laminierte Zettel geworden – „von Wertigkeit fehlte jede Spur“.\n| Intern | Extern |\n|---|---|\n| Poster, erklärende Broschüre, Mappen, Plastikkarte, Werte auf dem Dienstausweis, Bildschirmschoner, Schreibtischunterlage, Gestaltung von Foyer und Räumen, Imagefilm, Mitarbeiterzeitschrift, Roadshow, Selbstcheck nach Kundenbesuch oder Telefonat | Imagebroschüre, Beilage, Anschreiben an Kunden und Lieferanten, Werbemittel |\n\n**5. Anwendung schulen.** Jeder muss geschult werden – von oben nach unten, damit Vorgesetzte die Werte vorleben können, auch zeitlich. Gruppen von 15 bis 30 möglichst ähnlichen Teilnehmenden, etwas Theorie und viele **Fallbeispiele**. Zwei Botschaften gehören dazu: Werte ersetzen weder Denken noch Sachverstand und beschneiden nicht die Individualität. Und Werte können sich scheinbar widersprechen – wie **Qualität und Effizienz**: Auf die Spitze getriebene Qualität wird unbezahlbar; gesucht ist der Punkt, an dem sie gut genug und die Kosten wettbewerbsfähig sind.\n\n**6. Eine verantwortliche Person benennen.** Jemand, der Theorie und Praxis beherrscht und vor allem mit Menschen und ihren Schwächen gut umgehen kann. Am besten als **Stabsstelle direkt bei der Geschäftsführung**, ähnlich einer Ombudsperson. Personalchef oder Betriebsrat eignen sich eher nicht, weil ihre Rollen die Neutralität im Konflikt belasten.\n\n**7. Anwendung über das Qualitätsmanagement prüfen.** Hier werden laut Welther die meisten Fehler gemacht. Vorhandene Prozesse werden erweitert – Mitarbeiter- und Führungskräftegespräche, Feedbacks, interne und externe Audits mit Kriterien für das Leben der Werte, gegebenenfalls eine Balanced Scorecard (Teil 5).\n\n**8. Kulturentwicklung regelmäßig messen.** Nicht nur vor dem Start, sondern projektbegleitend und danach – getrennt nach Bereichen, um zu sehen, wo nachgesteuert werden muss.",
+   "modul": "why",
+   "bezug_ih": "- **Bereich statt Konzern:** Für Hagen gilt Welthers bereichsbezogene Variante (Teil 4): Ein eigenes Werteset ist möglich, braucht aber das Einverständnis der übergeordneten Leitung und muss zu den Werten und Führungsgrundsätzen der DB passen. Kläre das im Erwartungsgespräch mit der Netzleitung.\n- **Von oben nach unten – und zugleich gemeinsam:** Welther betont die Spitze, lässt aber offen, wer die Werte erarbeitet. Für ein gemeinsames WHY spricht viel dafür, das Team zu beteiligen. Dein Vorleben entscheidet trotzdem über die Glaubwürdigkeit.\n- **Fünf bis zehn Begriffe, nicht ein Text:** Kurz benannte Werte wie Sicherheit, Verlässlichkeit, Offenheit, Zusammenhalt lassen sich auf der Baustelle zitieren; ein Leitbildtext nicht.\n- **Spannungen offen benennen:** Welthers Beispiel Qualität und Effizienz entspricht in der Instandhaltung dem Spannungsfeld zwischen Sicherheit und Zeitplan. Wer das in Schulungen offen anspricht, nimmt den Werten die Naivität – wobei Sicherheit in der IH kein Wert zum Abwägen, sondern eine Grenze ist.\n- **Einordnung:** Die acht Schritte sind ein Beratungsvorgehen, keine Forschungsergebnisse; Welther verkauft selbst die Messung und Begleitung. Seine Warnung vor dem verwaisten Werteprojekt deckt sich mit Volls Beobachtung zu Leitbildern, die „ein müdes Lächeln“ ernten. Bei der DB ist die Rolle einer Werte-Ansprechperson neben Betriebsrat, Compliance und Personal genau zu klären – Welthers Rat, den Betriebsrat außen vor zu lassen, gilt für die Ombudsrolle, nicht für die Einführung selbst.",
+   "frage": "Welche fünf bis zehn Begriffe würden mein künftiges Team in Hagen beschreiben, wenn es so arbeitet, wie ich es mir wünsche?",
+   "experiment": "**Werte-Projekt im Kleinen vorbereiten.**\n1. Schreib zu jedem der acht Schritte einen Satz, wie er in Hagen aussehen könnte – vom Ziel bis zur Wiederholungsmessung.\n2. Markiere die Schritte, für die du die Zustimmung der Netzleitung oder des Betriebsrats brauchst.\n3. Formuliere fünf bis zehn Wertebegriffe als Vorschlag – ausdrücklich als Entwurf für die gemeinsame Arbeit mit dem Team.\n4. Notiere zu jedem Begriff ein Spannungsfeld, in das er im Alltag geraten wird.",
+   "karten": [
+    {
+     "frage": "Welche Grundvoraussetzung nennt Welther für werteorientierte Führung?",
+     "antwort": "Die oberste Führungsebene hat das Konzept angenommen und lebt es konsequent vor; eingeführt wird von oben nach unten."
+    },
+    {
+     "frage": "Wie viele Werte empfiehlt Welther, und in welcher Form?",
+     "antwort": "Fünf bis zehn Werte, als einzelne Begriffe (Substantiv oder Adjektiv), damit man sich in angespannten Situationen schnell darauf berufen kann."
+    },
+    {
+     "frage": "Warum eignen sich laut Welther Personalchef oder Betriebsrat nicht als Werte-Ansprechperson?",
+     "antwort": "Weil ihre eigenen Rollen ihre Neutralität im Konfliktfall belasten; besser ist eine Stabsstelle direkt bei der Geschäftsführung, ähnlich einer Ombudsperson."
+    }
+   ]
+  },
   {
    "id": "drive-20261128-1",
    "date": "2026-11-28",
