@@ -278,9 +278,9 @@
    "h": "3c7e50507eb0",
    "titel": "The Intelligence Trap_ Why Smart People Do Stupid Things and How to Make Wiser Decisions.pdf",
    "buch": "David Robson – The Intelligence Trap (Hodder & Stoughton, 2019)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-11-17",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-01",
    "plan": [
     {
      "teil": 1,
@@ -346,9 +346,10 @@
      "teil": 11,
      "thema": "Synthese: Begriffe der Dummheit und der Weisheit (Anhang), Transfer in die Instandhaltung, offene Fragen",
      "kapitel": "Anhang, Synthese",
-     "impuls": null
+     "impuls": "drive-20261201-2"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-01"
   },
   {
    "h": "2fde8bb35b3d",
@@ -432,7 +433,7 @@
    "buch": "Andreas Welther – Werteorientierte Führung (bookboon, 2020)",
    "status": "in_arbeit",
    "begonnen": "2026-11-28",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-01",
    "plan": [
     {
      "teil": 1,
@@ -450,7 +451,7 @@
      "teil": 3,
      "thema": "Kultur messen nach dem Barrett-Modell: drei Fragen, sieben Bewusstseinsebenen, kulturelle Entropie, Wertesprünge, Business Needs Scorecard",
      "kapitel": "4, Anhang",
-     "impuls": null
+     "impuls": "drive-20261201-1"
     },
     {
      "teil": 4,
