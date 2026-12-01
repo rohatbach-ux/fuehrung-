@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:35:13.288Z",
+ "updated": "2026-12-01T22:44:26.765Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-ca7ec10788",
+     "title": "Raumfahrt: Der große Plan von Isar Aerospace / Kraftwerke: Die große Posse um die Bundesnetzagentur",
+     "date": "2026-12-01T05:02:11.000Z",
+     "duration": 552,
+     "audio": "https://audio.podigee-cdn.net/2657644-m-ed62e6c17fcf3da35ca1ec172d315802.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2256-raumfahrt-der-grosse-plan-von-isar-aerospace-kraftwerke-die-grosse-posse-um-die-bundesnetzagentur",
+     "desc": "Kaum Angebot, viel Nachfrage: Das Münchener Start-up hat kaum mit Marktrisiken zu kämpfen – und entsprechend große Pläne. Nur einen kleinen Wermutstropfen gibt es."
+    },
+    {
      "id": "morningbriefing-18f6dace09",
      "title": "Regierung: Der Streit um die Rente eskaliert / Spanien: Rechtsbündnis gewinnt bei Wahlen",
      "date": "2026-11-30T05:01:56.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2652051-m-b276b2ec62745918f43d8c3f1601f6e7.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2252-handel-nach-dem-deal-ist-vor-dem-streit-pharma-bayer-streicht-neues-medikament-fur-deutschland",
      "desc": "Der US-Präsident könnte noch diese Woche neue Zölle gegen die EU und weitere Länder verkünden. Offiziell geht es ihm um Dumping-Importe. Auch der neue Kongress kann ihn nur schwer stoppen."
-    },
-    {
-     "id": "morningbriefing-32db820ad0",
-     "title": "Nvidia: Die wundersame Rückkehr des Gründers / Haushalt: Die Schuldentricks des Lars Klingbeil",
-     "date": "2026-11-24T04:50:19.000Z",
-     "duration": 536,
-     "audio": "https://audio.podigee-cdn.net/2652050-m-15f954832c8b85921869667967aae263.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2251-nvidia-die-wundersame-ruckkehr-des-grunders-haushalt-die-schuldentricks-des-lars-klingbeil",
-     "desc": "Die überraschende Rückkehr von Nvidia-Chef Jensen Huang zeigt die tiefen Philosophieunterschiede mit Blick auf den Fortschritt. Dennoch ist die Strategie von US-Präsident Donald Trump riskant"
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-c8601d6c03",
+     "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
+     "date": "2026-12-01T11:03:05.000Z",
+     "duration": 1690,
+     "audio": "https://audio.hbr.org/ideacast/20261130080558_488071-HierarchiesAren_tBad.MostJustNeedFixing..mp3",
+     "link": "https://hbr.org/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
+     "desc": "Hierarchies are often associated with bureaucracy: slow, risk-averse, unproductive. But according to Nir Halevy, a professor at Stanford University, the problem isn’t the structure. It’s whether the hierarchy is functioning well or not. He explains how to diagnose and fix common problems so that your organization reaps the benefits of a good hierarchical system, including greater trust, clearer incentives, and ultimately, better collective performance. Halevy is the author of the book Level Up: Why Hierarchies are Broken and How to Fix Them."
+    },
     {
      "id": "ideacast-e50c2fbe62",
      "title": "Innovation Summit 2026: FedEx’s Raj Subramaniam on Innovating at the Speed of Global Commerce",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20260923133912_482972-HowAIIsChangingCommunication_WeighingEfficiencywithEfficacy.mp3",
      "link": "https://hbr.org/podcast/2026/09/how-ai-is-changing-communication-weighing-efficiency-with-efficacy",
      "desc": "AI is rapidly changing how top leaders communicate with employees, customers, boards, and each other. In episode 2 of a special four-part series on how AI is changing leadership, we explore how executives can use AI to improve communication without outsourcing the thinking, judgment, and empathy that make it effective. Stanford professor Matt Abrahams and Zapier CEO Wade Foster discuss how leaders are using AI to synthesize information, structure ideas, prepare for difficult conversations, and rehearse for high-stakes moments. They also explain why leaders should be wary of letting AI write…"
-    },
-    {
-     "id": "ideacast-91fa32cee3",
-     "title": "What New CEOs Get Wrong About the Job",
-     "date": "2026-09-22T11:03:20.000Z",
-     "duration": 1818,
-     "audio": "https://audio.hbr.org/ideacast/20260921132656_495101-WhatNewCEOsGetWrongAbouttheJob.mp3",
-     "link": "https://hbr.org/podcast/2026/09/what-new-ceos-get-wrong-about-the-job",
-     "desc": "Becoming CEO can look like the culmination of a career. But the skills that help someone rise to the top job aren't necessarily the ones that make them successful once they get there. Nitin Nohria, former dean of Harvard Business School, has spent three decades studying CEOs and working with new leaders as they adjust to the demands of the role. He says one of the biggest surprises for new CEOs is realizing that they can't—and shouldn't—run the company themselves. Instead, their job is to create the conditions for their leadership team to run it well. He also explains how CEOs can stay conn…"
     }
    ]
   }
