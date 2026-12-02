@@ -357,7 +357,7 @@
    "buch": "Verena Voll – Neu in Führung: Praxisleitfaden für angehende Führungskräfte (bookboon, 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-11-26",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-02",
    "plan": [
     {
      "teil": 1,
@@ -387,7 +387,7 @@
      "teil": 5,
      "thema": "Führungsstile II: Verhaltensgitter nach Blake und Mouton, situative Führung nach Reifegrad",
      "kapitel": "3 (3–4)",
-     "impuls": null
+     "impuls": "drive-20261202-2"
     },
     {
      "teil": 6,
@@ -469,6 +469,70 @@
      "teil": 6,
      "thema": "Synthese: Werte für das Netz Hagen, Spannungen zu Muller und Robson, offene Fragen",
      "kapitel": "gesamt",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "1a943a7c54e7",
+   "titel": "menschorientierte-transformation.pdf",
+   "buch": "Andreas Käter, Lutz Passow – Menschorientierte Transformation (bookboon, 2019)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-02",
+   "zuletzt": "2026-12-02",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Komplex statt kompliziert: Ungewissheit, neuer Fehlerbegriff, drei Fragen an die Organisation, WARUM, Partizipation und A+K=E",
+     "kapitel": "Einleitung, 1",
+     "impuls": "drive-20261202-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Führung in Transformation: traditionell und agil, Kennen/Können/Wollen/Sollen, Agile Model, Empowering Leadership, fünf Wertkomponenten, Nokia",
+     "kapitel": "2",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Teams führen: sechs Aufgaben synergetischer Teamführung, Lehre vom Fußballtrainer (authentisch, klare Rolle, fördern, das Team spielt)",
+     "kapitel": "3",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Haus der Zukunftsfähigkeit: fünf gute Gründe, vier Lernräume, Theorie X/Y, Selbstorganisation, Umsetzungsprozess in 17 Schritten",
+     "kapitel": "4",
+     "impuls": null
+    },
+    {
+     "teil": 5,
+     "thema": "Sinnorientierte Führung: Purpose Driven Organization, vier Kernaspekte von Sinn, Purpose-Prozess, Hindernisse, Purpose-Statement",
+     "kapitel": "5",
+     "impuls": null
+    },
+    {
+     "teil": 6,
+     "thema": "Weg zur agilen Organisation I: vier Fragen, Anreize und WARUM, Unternehmensleitung, Teamziele, Wertschöpfungsteams, Bedürfnisse und Flow",
+     "kapitel": "6.1–6.4",
+     "impuls": null
+    },
+    {
+     "teil": 7,
+     "thema": "Weg zur agilen Organisation II: Kanban und Stand-up, Muster brechen, externe Begleitung und Zukunftsteam, Mindset",
+     "kapitel": "6.5–6.8",
+     "impuls": null
+    },
+    {
+     "teil": 8,
+     "thema": "Transformationsreise in vier Etappen: Assessment mit fünf Kernkompetenzen, WARUM klären, Hindernisse beseitigen, Umsetzung",
+     "kapitel": "7",
+     "impuls": null
+    },
+    {
+     "teil": 9,
+     "thema": "Synthese: Kernideen, Transfer in die Instandhaltung, offene Fragen",
+     "kapitel": "–",
      "impuls": null
     }
    ]
