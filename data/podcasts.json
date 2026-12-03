@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:44:26.765Z",
+ "updated": "2026-12-03T03:54:40.848Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-3d294fe6a0",
+     "title": "Ford ist nicht der letzte Kahlschlag in der Autoindustrie",
+     "date": "2026-12-02T04:53:29.000Z",
+     "duration": 513,
+     "audio": "https://audio.podigee-cdn.net/2657645-m-9f4b3bf664b3fbc1db88e0fe555ec937.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2257-ford-ist-nicht-der-letzte-kahlschlag-in-der-autoindustrie",
+     "desc": "Dass der Autobauer die Produktion in Deutschland einstellt, ist ein Problem – allerdings nicht das größte. Statt zu lamentieren, sollte die Politik jetzt einen anderen Fehler beheben."
+    },
+    {
      "id": "morningbriefing-ca7ec10788",
      "title": "Raumfahrt: Der große Plan von Isar Aerospace / Kraftwerke: Die große Posse um die Bundesnetzagentur",
      "date": "2026-12-01T05:02:11.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2652052-m-f2b0ca01f30585b01fc201c4c3ef2b1f.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2253-regierung-der-grosse-reformbasar-rustung-helsing-greift-nach-dem-krimbrucken-waffenbauer",
      "desc": "Über der Generaldebatte des Bundestags schwebte gestern der Reformstreit der Regierung über Arbeitsmarkt und Steuern. Doch am Abend zeichnet sich ausgerechnet bei der Rente ein Kompromiss ab."
-    },
-    {
-     "id": "morningbriefing-8752ec4f48",
-     "title": "Handel: Nach dem Deal ist vor dem Streit / Pharma: Bayer streicht neues Medikament für Deutschland",
-     "date": "2026-11-25T04:54:48.000Z",
-     "duration": 511,
-     "audio": "https://audio.podigee-cdn.net/2652051-m-b276b2ec62745918f43d8c3f1601f6e7.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2252-handel-nach-dem-deal-ist-vor-dem-streit-pharma-bayer-streicht-neues-medikament-fur-deutschland",
-     "desc": "Der US-Präsident könnte noch diese Woche neue Zölle gegen die EU und weitere Länder verkünden. Offiziell geht es ihm um Dumping-Importe. Auch der neue Kongress kann ihn nur schwer stoppen."
     }
    ]
   },
