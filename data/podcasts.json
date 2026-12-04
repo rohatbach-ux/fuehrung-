@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:54:40.848Z",
+ "updated": "2026-12-04T05:17:37.750Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,24 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-59dfd40c9d",
+     "title": "Nvidia: Huang sagt vor dem Senat aus / Sicherheit: Das gefährlichste Tool des Internets",
+     "date": "2026-12-04T04:59:41.000Z",
+     "duration": 487,
+     "audio": "https://audio.podigee-cdn.net/2657647-m-3b17b1f2b0eb00dab57a05b3a5196714.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2259-nvidia-huang-sagt-vor-dem-senat-aus-sicherheit-das-gefahrlichste-tool-des-internets",
+     "desc": "Der Nvidia-Chef muss sich drei Stunden von den Senatoren befragen lassen. Er gibt sich unwissend, demütig – und schwingt sich dann zu einem Versprechen auf."
+    },
+    {
+     "id": "morningbriefing-0bacb19592",
+     "title": "Energiepolitik: Gas wird teurer, Sprit kaum billiger",
+     "date": "2026-12-03T04:52:12.000Z",
+     "duration": 494,
+     "audio": "https://audio.podigee-cdn.net/2657646-m-379908bf517d82df4ffabc221542abc5.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2258-energiepolitik-gas-wird-teurer-sprit-kaum-billiger",
+     "desc": "Sprit zu teuer, Gas zu knapp – und politische Antworten, die das Gegenteil des Versprochenen erreichen. Die Energiepolitik ist eine weitere Schwachstelle von Schwarz-Rot."
+    },
+    {
      "id": "morningbriefing-3d294fe6a0",
      "title": "Ford ist nicht der letzte Kahlschlag in der Autoindustrie",
      "date": "2026-12-02T04:53:29.000Z",
@@ -1157,24 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2652054-m-495ff309b34cc89be54d69138a61af33.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2255-regierung-der-streit-um-die-rente-eskaliert-spanien-rechtsbundnis-gewinnt-bei-wahlen",
      "desc": "Plastiksteuer, Zuckersteuer, kalte Progression? Das war alles nichts gegen den Streit, den die SPD nun bei der Rente beschwört. Das liegt auch an einer spektakulären Wendehals-Geschichte."
-    },
-    {
-     "id": "morningbriefing-180be11e30",
-     "title": "SAP: 10.000 Stellen weg – aber auch weniger?",
-     "date": "2026-11-27T04:56:57.000Z",
-     "duration": 536,
-     "audio": "https://audio.podigee-cdn.net/2652053-m-1a3f3a4d7e67e567db51520eb7e206ed.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2254-sap-10-000-stellen-weg-aber-auch-weniger",
-     "desc": "Der Softwarekonzern steht unter Druck durch KI. Ein großes Jobabbau-Programm soll helfen – am Ende könnten dennoch mehr Menschen als bisher im Unternehmen arbeiten."
-    },
-    {
-     "id": "morningbriefing-232d4a8993",
-     "title": "Regierung: Der große Reformbasar / Rüstung: Helsing greift nach dem Krimbrücken-Waffenbauer",
-     "date": "2026-11-26T04:48:08.000Z",
-     "duration": 462,
-     "audio": "https://audio.podigee-cdn.net/2652052-m-f2b0ca01f30585b01fc201c4c3ef2b1f.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2253-regierung-der-grosse-reformbasar-rustung-helsing-greift-nach-dem-krimbrucken-waffenbauer",
-     "desc": "Über der Generaldebatte des Bundestags schwebte gestern der Reformstreit der Regierung über Arbeitsmarkt und Steuern. Doch am Abend zeichnet sich ausgerechnet bei der Rente ein Kompromiss ab."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-0a1ebf46f9",
+     "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+     "date": "2026-12-03T11:04:25.000Z",
+     "duration": 1627,
+     "audio": "https://audio.hbr.org/ideacast/20261201130725_802200-InnovationSummit2026_HCLTech_sCVijayakumaronPivotingfortheAIEra.mp3",
+     "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
+     "desc": "In this special bonus episode, recorded live at HBR’s Innovation Summit, C Vijayakumar, CEO of HCLTech, talks with Alison Beard about how to lead with transparent communication in times of transition, the company’s ambitions plan to double their revenue with half the people, and the challenges enterprises face in scaling AI adoption. The November 12 Innovation Summit brought together business leaders and leading thinkers to examine how companies can innovate at speed, rethink how their organizations work in the AI era, and translate new ideas and technologies into business results. Our next…"
+    },
     {
      "id": "ideacast-c8601d6c03",
      "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20260928124841_622764-WhatRetailLegendRonJohnsonLearnedfromApplesSuccessandJCPenneysFailure.mp3",
      "link": "https://hbr.org/podcast/2026/09/what-retail-legend-ron-johnson-learned-from-apples-success-and-jcpenneys-failure",
      "desc": "How do you know when to trust your previous experience in a transformation environment, and how do you know when to listen, observe, and adapt? Ron Johnson helped create the Apple Store and transform Target into a design-forward retailer. But when he brought his approach to JCPenney, his transformation failed. He explains why leaders shouldn't rely too heavily on data when they're trying to create something that hasn't been done before, how Steve Jobs used patience and diverse perspectives to drive innovation, and why great customer experiences depend on empowering employees to solve proble…"
-    },
-    {
-     "id": "ideacast-77dc1816b1",
-     "title": "How AI Is Changing Communication: Weighing Efficiency with Efficacy",
-     "date": "2026-09-24T12:04:33.000Z",
-     "duration": 2019,
-     "audio": "https://audio.hbr.org/ideacast/20260923133912_482972-HowAIIsChangingCommunication_WeighingEfficiencywithEfficacy.mp3",
-     "link": "https://hbr.org/podcast/2026/09/how-ai-is-changing-communication-weighing-efficiency-with-efficacy",
-     "desc": "AI is rapidly changing how top leaders communicate with employees, customers, boards, and each other. In episode 2 of a special four-part series on how AI is changing leadership, we explore how executives can use AI to improve communication without outsourcing the thinking, judgment, and empathy that make it effective. Stanford professor Matt Abrahams and Zapier CEO Wade Foster discuss how leaders are using AI to synthesize information, structure ideas, prepare for difficult conversations, and rehearse for high-stakes moments. They also explain why leaders should be wary of letting AI write…"
     }
    ]
   }
