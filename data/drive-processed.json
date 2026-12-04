@@ -433,7 +433,7 @@
    "buch": "Andreas Welther – Werteorientierte Führung (bookboon, 2020)",
    "status": "in_arbeit",
    "begonnen": "2026-11-28",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-04",
    "plan": [
     {
      "teil": 1,
@@ -463,7 +463,7 @@
      "teil": 5,
      "thema": "Dauerhaft verankern über Qualitätsmanagement: Audits in drei Stufen, Mitarbeitergespräch, Entropie, Balanced Scorecard – und der Nutzen",
      "kapitel": "7, Nutzen",
-     "impuls": null
+     "impuls": "drive-20261204-2"
     },
     {
      "teil": 6,
@@ -479,7 +479,7 @@
    "buch": "Andreas Käter, Lutz Passow – Menschorientierte Transformation (bookboon, 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-12-02",
-   "zuletzt": "2026-12-02",
+   "zuletzt": "2026-12-04",
    "plan": [
     {
      "teil": 1,
@@ -491,7 +491,7 @@
      "teil": 2,
      "thema": "Führung in Transformation: traditionell und agil, Kennen/Können/Wollen/Sollen, Agile Model, Empowering Leadership, fünf Wertkomponenten, Nokia",
      "kapitel": "2",
-     "impuls": null
+     "impuls": "drive-20261204-1"
     },
     {
      "teil": 3,
