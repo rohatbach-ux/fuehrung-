@@ -357,7 +357,7 @@
    "buch": "Verena Voll – Neu in Führung: Praxisleitfaden für angehende Führungskräfte (bookboon, 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-11-26",
-   "zuletzt": "2026-12-05",
+   "zuletzt": "2026-12-06",
    "plan": [
     {
      "teil": 1,
@@ -405,7 +405,7 @@
      "teil": 8,
      "thema": "Unternehmensleitbild, Führungsgrundsätze und agile Mitarbeitergespräche in fünf Schritten",
      "kapitel": "5.1–5.2",
-     "impuls": null
+     "impuls": "drive-20261206-2"
     },
     {
      "teil": 9,
@@ -431,9 +431,9 @@
    "h": "63dab5759d4f",
    "titel": "werteorientierte-fuhrung.pdf",
    "buch": "Andreas Welther – Werteorientierte Führung (bookboon, 2020)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-11-28",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-06",
    "plan": [
     {
      "teil": 1,
@@ -469,9 +469,10 @@
      "teil": 6,
      "thema": "Synthese: Werte für das Netz Hagen, Spannungen zu Muller und Robson, offene Fragen",
      "kapitel": "gesamt",
-     "impuls": null
+     "impuls": "drive-20261206-1"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-06"
   },
   {
    "h": "1a943a7c54e7",
