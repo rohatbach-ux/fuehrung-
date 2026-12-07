@@ -480,7 +480,7 @@
    "buch": "Andreas Käter, Lutz Passow – Menschorientierte Transformation (bookboon, 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-12-02",
-   "zuletzt": "2026-12-05",
+   "zuletzt": "2026-12-07",
    "plan": [
     {
      "teil": 1,
@@ -504,7 +504,7 @@
      "teil": 4,
      "thema": "Haus der Zukunftsfähigkeit: fünf gute Gründe, vier Lernräume, Theorie X/Y, Selbstorganisation, Umsetzungsprozess in 17 Schritten",
      "kapitel": "4",
-     "impuls": null
+     "impuls": "drive-20261207-2"
     },
     {
      "teil": 5,
@@ -534,6 +534,58 @@
      "teil": 9,
      "thema": "Synthese: Kernideen, Transfer in die Instandhaltung, offene Fragen",
      "kapitel": "–",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "3edd0f560257",
+   "titel": "DB Rollenmodell_Aug2022_Broschüre deutsch (1).pdf",
+   "buch": "Deutsche Bahn AG – Das DB Rollenmodell (Broschüre, Stand Juni 2022)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-07",
+   "zuletzt": "2026-12-07",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Herkunft aus Starker Schiene und Kompass für ein starkes Miteinander (fünf Prinzipien), Entwicklungsgrundsätze, acht Rollen mit Zuordnung zu den Prinzipien und zum äußeren Ring, Besetzungsfragen, drei Karrierewege und sechs Ebenen",
+     "kapitel": "S. 1–11",
+     "impuls": "drive-20261207-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Veränder:in (Offenheit fördern, Veränderungsbedarf erkennen, Veränderungen vorantreiben) und Unternehmer:in (Markt verstehen, strategisch handeln, Wachstum generieren) mit Verhaltensankern und Levelbeschreibungen",
+     "kapitel": "S. 12–15",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Kundenkenner:in (Kundenbedürfnisse verstehen, kundenorientiert handeln, Zufriedenheit steigern; Kunden auch intern) und Einfachmacher:in (Kompliziertheit bewältigen, Abläufe vereinfachen, Arbeitsfähigkeit sichern) mit Levels",
+     "kapitel": "S. 16–19",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Ergebnismanager:in (Zielabweichung erkennen, zielorientiert handeln, Wirksamkeit sichern) und Coach (Verantwortung fördern, Entwicklung fördern, motivierendes Arbeitsklima) mit Levels",
+     "kapitel": "S. 20–23",
+     "impuls": null
+    },
+    {
+     "teil": 5,
+     "thema": "Vernetzer:in (System verstehen, Kooperation fördern, Synergien schaffen) und Konfliktlöser:in (Kritisches erkennen, Konflikte eingehen, Dialogkultur stärken) mit Levels",
+     "kapitel": "S. 24–27",
+     "impuls": null
+    },
+    {
+     "teil": 6,
+     "thema": "Anwendungsfelder: Anforderungsanalyse und verhaltensorientiertes Interview bei Auswahl und Besetzung, Standortbestimmung im Team, eigene Entwicklung mit Leitfragen",
+     "kapitel": "S. 28–33",
+     "impuls": null
+    },
+    {
+     "teil": 7,
+     "thema": "Synthese: Rollenprofil für die Leitung der Instandhaltung, Abgleich mit den anderen Reihen, offene Fragen",
+     "kapitel": "gesamt",
      "impuls": null
     }
    ]
