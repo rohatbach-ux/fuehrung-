@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:32:17.405Z",
+ "updated": "2026-12-08T15:35:04.749Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-c497ef671b",
+     "title": "Sachsen-Anhalt: Wenn Demokratie nicht mehr überzeugt / Ukrainekrieg: Russlands Verzweiflungskampf",
+     "date": "2026-12-08T04:51:16.000Z",
+     "duration": 549,
+     "audio": "https://audio.podigee-cdn.net/2663847-m-fabe048075cb2e49c5089a282a9f5f88.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2261-sachsen-anhalt-wenn-demokratie-nicht-mehr-uberzeugt-ukrainekrieg-russlands-verzweiflungskampf",
+     "desc": "Auf den letzten Metern könnte die lange als sicher geglaubte Wahl des ersten AfD‑Ministerpräsidenten noch scheitern. Das wäre ein Segen fürs Land – aber leider nicht die Lösung des Problems."
+    },
+    {
      "id": "morningbriefing-7ca4fb7f61",
      "title": "Das Ende der 35-Stunden-Woche ist erst der Anfang der Zumutungen",
      "date": "2026-12-07T04:56:41.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2657645-m-9f4b3bf664b3fbc1db88e0fe555ec937.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2257-ford-ist-nicht-der-letzte-kahlschlag-in-der-autoindustrie",
      "desc": "Dass der Autobauer die Produktion in Deutschland einstellt, ist ein Problem – allerdings nicht das größte. Statt zu lamentieren, sollte die Politik jetzt einen anderen Fehler beheben."
-    },
-    {
-     "id": "morningbriefing-ca7ec10788",
-     "title": "Raumfahrt: Der große Plan von Isar Aerospace / Kraftwerke: Die große Posse um die Bundesnetzagentur",
-     "date": "2026-12-01T05:02:11.000Z",
-     "duration": 552,
-     "audio": "https://audio.podigee-cdn.net/2657644-m-ed62e6c17fcf3da35ca1ec172d315802.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2256-raumfahrt-der-grosse-plan-von-isar-aerospace-kraftwerke-die-grosse-posse-um-die-bundesnetzagentur",
-     "desc": "Kaum Angebot, viel Nachfrage: Das Münchener Start-up hat kaum mit Marktrisiken zu kämpfen – und entsprechend große Pläne. Nur einen kleinen Wermutstropfen gibt es."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-afb1270f2a",
+     "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+     "date": "2026-12-08T11:04:25.000Z",
+     "duration": 1877,
+     "audio": "https://audio.hbr.org/ideacast/20261204094206_110180-TSMCFounderMorrisChangonBuildingaCompanytheWorldDependsOn.mp3",
+     "link": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
+     "desc": "There are companies that make your life easier, ones that you rely on at work and at home, and others that feel essential in our everyday lives. And then . . . there’s Taiwan Semiconductor. TSMC is often referred to as the most important company in the world. The globe’s largest semiconductor maker, it’s estimated to produce more than 90% of the advanced chips vital for smartphones and AI applications. The company was founded nearly 40 years ago by Morris Chang, a veteran of Texas Instruments and General Instrument, who pioneered in Taiwan a stunningly successful business model that no one …"
+    },
     {
      "id": "ideacast-0a1ebf46f9",
      "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20260930152004_957489-HowAIIsChangingInnovation_WhySpeedAloneIsn_taStrategy.mp3",
      "link": "https://hbr.org/podcast/2026/10/how-ai-is-changing-innovation-why-speed-alone-isnt-a-strategy",
      "desc": "AI is making it faster and cheaper than ever to turn ideas into prototypes, products, and businesses—but that abundance creates new challenges for leaders. In episode 3 of a special four-part series on how AI is changing leadership, we look at the ways industry leaders are using AI to truly gain a competitive edge and innovate for the future. Cisco Chief Product Officer Jeetu Patel explains how AI is changing the pace and nature of innovation, why human judgment and taste become more important when everyone has access to the same tools, and how companies can use AI to tackle problems they c…"
-    },
-    {
-     "id": "ideacast-47ee191cb6",
-     "title": "What Retail Legend Ron Johnson Learned from Apple’s Success and JCPenney’s Failure",
-     "date": "2026-09-29T11:04:33.000Z",
-     "duration": 1952,
-     "audio": "https://audio.hbr.org/ideacast/20260928124841_622764-WhatRetailLegendRonJohnsonLearnedfromApplesSuccessandJCPenneysFailure.mp3",
-     "link": "https://hbr.org/podcast/2026/09/what-retail-legend-ron-johnson-learned-from-apples-success-and-jcpenneys-failure",
-     "desc": "How do you know when to trust your previous experience in a transformation environment, and how do you know when to listen, observe, and adapt? Ron Johnson helped create the Apple Store and transform Target into a design-forward retailer. But when he brought his approach to JCPenney, his transformation failed. He explains why leaders shouldn't rely too heavily on data when they're trying to create something that hasn't been done before, how Steve Jobs used patience and diverse perspectives to drive innovation, and why great customer experiences depend on empowering employees to solve proble…"
     }
    ]
   }
