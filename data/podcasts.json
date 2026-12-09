@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:35:04.749Z",
+ "updated": "2026-12-09T17:58:34.313Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-8c50630ac5",
+     "title": "Der CDU bleiben jetzt zwei Jahre Zeit, sich neu zu erfinden",
+     "date": "2026-12-09T04:56:23.000Z",
+     "duration": 495,
+     "audio": "https://audio.podigee-cdn.net/2663848-m-27e9f1fdecb5c6c30d26f0529c79b51e.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2262-der-cdu-bleiben-jetzt-zwei-jahre-zeit-sich-neu-zu-erfinden",
+     "desc": "Der AfD-Erfolg von Magdeburg ist schwer zu entschuldigen, aber leicht zu begründen. Im Mittelpunkt steht das Scheitern von Union und SPD. Dagegen hilft nur ein Bruch mit alten Ritualen."
+    },
+    {
      "id": "morningbriefing-c497ef671b",
      "title": "Sachsen-Anhalt: Wenn Demokratie nicht mehr überzeugt / Ukrainekrieg: Russlands Verzweiflungskampf",
      "date": "2026-12-08T04:51:16.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2657646-m-379908bf517d82df4ffabc221542abc5.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2258-energiepolitik-gas-wird-teurer-sprit-kaum-billiger",
      "desc": "Sprit zu teuer, Gas zu knapp – und politische Antworten, die das Gegenteil des Versprochenen erreichen. Die Energiepolitik ist eine weitere Schwachstelle von Schwarz-Rot."
-    },
-    {
-     "id": "morningbriefing-3d294fe6a0",
-     "title": "Ford ist nicht der letzte Kahlschlag in der Autoindustrie",
-     "date": "2026-12-02T04:53:29.000Z",
-     "duration": 513,
-     "audio": "https://audio.podigee-cdn.net/2657645-m-9f4b3bf664b3fbc1db88e0fe555ec937.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2257-ford-ist-nicht-der-letzte-kahlschlag-in-der-autoindustrie",
-     "desc": "Dass der Autobauer die Produktion in Deutschland einstellt, ist ein Problem – allerdings nicht das größte. Statt zu lamentieren, sollte die Politik jetzt einen anderen Fehler beheben."
     }
    ]
   },
