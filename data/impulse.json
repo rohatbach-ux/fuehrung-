@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-08T04:07:41+00:00",
+ "updated": "2026-12-09T04:07:25+00:00",
  "items": [
+  {
+   "id": "drive-20261209-1",
+   "date": "2026-12-09",
+   "herkunft": "drive",
+   "reihe": {
+    "buch": "DB Rollenmodell",
+    "teil": 2,
+    "von": 7
+   },
+   "titel": "Veränder:in und Unternehmer:in: Bahn frei für Neues",
+   "quelle": {
+    "name": "Deutsche Bahn AG – Das DB Rollenmodell (Broschüre, Stand Juni 2022), Rollen Veränder:in und Unternehmer:in (S. 12–15)",
+    "url": ""
+   },
+   "sprache": "de",
+   "kernaussage": "Die beiden Rollen zum Prinzip „Bahn frei für Neues“ verlangen, Veränderungsbedarf zu erkennen, Vorhaben nach Machbarkeit und Nutzen zu priorisieren und andere dafür zu gewinnen, sowie Markt und Strategie zu verstehen und für den eigenen Bereich zu übersetzen. Auf den mittleren Ebenen heißt das: Raum zum Ausprobieren schaffen, Veränderungen zielgerichtet vorantreiben und die Konzernstrategie konsequent in ein eigenes Arbeitsprogramm übersetzen.",
+   "deutsch": "> **„Hinterfragt Bestehendes, bringt eigene Ideen ein und ist offen für Veränderungen.“** – Anforderung an alle Beschäftigten, Ebene 1\n\n## 🔗 Anschluss an Teil 1\nIn Teil 1 ging es um Kompass, Aufbau und Ebenen des Modells. Jetzt folgen die Rollen im Detail, beginnend mit den beiden Rollen zum Prinzip **„Bahn frei für Neues“**. Beide liegen im äußeren Ring im Bereich *Business strategisch*.\n\n## 🔄 Veränder:in\n**Kurzbeschreibung:** Visionen entwickeln, neue Ideen fördern und Veränderungen vorantreiben.\n\n| Facette | Verhaltensanker (in eigenen Worten) |\n|---|---|\n| **Offenheit fördern** | eine Kultur des Ausprobierens fördern, in der Scheitern erlaubt ist · neue Sicht- und Herangehensweisen wählen und andere dazu anregen · neue Perspektiven einbinden |\n| **Veränderungsbedarf erkennen** | Bestehendes kritisch und konstruktiv hinterfragen · Veränderungsbedarf in der Organisation erkennen und aufgreifen · Vorhaben **nachvollziehbar nach Machbarkeit und Nutzen priorisieren** |\n| **Veränderungen vorantreiben** | andere für Veränderungen gewinnen · Veränderungsprozesse mit Blick auf die wesentlichen Erfolgsfaktoren vorantreiben, **besonders das Stakeholdermanagement** · Ausdauer und Hartnäckigkeit zeigen |\n\n**Die sechs Ebenen:**\n1. **Mitarbeitende:** hinterfragen Bestehendes, bringen Ideen ein, sind offen für Veränderung.\n2. **Betriebliche und tarifliche Führungskräfte:** vermitteln die Notwendigkeit von Veränderungen und unterstützen sie aktiv.\n3. **Leitende und außertarifliche Führungskräfte:** schaffen Raum zum Ausprobieren und Lernen, stoßen Veränderungen an und treiben sie zielgerichtet voran.\n4. **Obere Führungskräfte 2/3:** treiben Veränderungen und Innovationen in Strukturen, Prozessen und Kultur und fördern Innovationsfreude.\n5. **Obere Führungskräfte 1:** initiieren tiefgreifende Veränderungen in Strukturen, Prozessen und Kultur.\n6. **Konzernführung:** beeinflusst und steuert die Transformation von Konzern und Branche.\n\n## 📈 Unternehmer:in\n**Kurzbeschreibung:** das Geschäft unternehmerisch weiterentwickeln.\n\n| Facette | Verhaltensanker (in eigenen Worten) |\n|---|---|\n| **Markt verstehen** | Mitbewerber, Branche und Marktentwicklung kennen · langfristige gesellschaftliche und technische Trends und ihre Folgen fürs Geschäft verstehen · Marktposition und Ziele von Konzern und eigenem Bereich kennen |\n| **Strategisch handeln** | Stärken, Schwächen, Chancen und Risiken stringent bewerten und so nachvollziehbare Entscheidungsgrundlagen schaffen · aus der Ausrichtung von Konzern oder Geschäftsbereich proaktiv eine Strategie für den eigenen Bereich ableiten · Konzern-, Funktional- und Bereichsstrategie **konsequent in ein Arbeitsprogramm umsetzen** |\n| **Wachstum generieren** | neue Technologien und Digitalisierung für Wachstum, Wirtschaftlichkeit oder Kundennutzen nutzen · mutig und besonnen auch nicht ganz kalkulierbare Risiken eingehen · Produkte oder Geschäftsmodelle weiterentwickeln |\n\n**Die sechs Ebenen:**\n1. **Mitarbeitende:** kennen die Unternehmensziele und ihren eigenen Wertbeitrag.\n2. **Betriebliche und tarifliche Führungskräfte:** vermitteln Ziele und Strategie im Team und richten ihren Bereich daran aus.\n3. **Leitende und außertarifliche Führungskräfte:** erkennen und nutzen Potenziale zur Weiterentwicklung des eigenen Bereichs, **übersetzen die Strategie für ihn** und handeln konsequent danach.\n4. **Obere Führungskräfte 2/3:** greifen Entwicklungen in Markt und Megatrends auf und leiten schlüssige Ziele und Maßnahmen ab.\n5. **Obere Führungskräfte 1:** treffen strategische Entscheidungen für ihren Bereich mit dem Ziel eines leistungsfähigen Gesamtverbunds.\n6. **Konzernführung:** initiiert Strategien, Geschäftsmodelle und Wachstumsszenarien für den Konzern.\n\n## 🧭 Was die Stufen zeigen\nMit jeder Ebene verschiebt sich der Schwerpunkt: vom **Mittragen** (Ebene 1 und 2) über das **Ermöglichen und Vorantreiben im eigenen Bereich** (Ebene 3) zum **Gestalten von Strukturen und Kultur** (Ebene 4 und 5). Wer auf eine höhere Ebene wechselt, wird also weniger daran gemessen, ob er Veränderungen gut umsetzt, als daran, ob er selbst welche auslöst und Strategie in eigene Ziele übersetzt.",
+   "modul": "change",
+   "bezug_ih": "- **„Scheitern erlaubt“ mit klarer Grenze:** In der Instandhaltung gilt die Kultur des Ausprobierens für Abläufe, Planung, Werkzeuge und Zusammenarbeit, nicht für Sicherheitsregeln. Diese Unterscheidung solltest du dem Team früh und ausdrücklich nennen, sonst klingt „Fehler erlaubt“ nach Beliebigkeit.\n- **Priorisieren nach Machbarkeit und Nutzen:** Wer neu kommt, sieht viele Baustellen. Der Anker verlangt, sie nachvollziehbar zu ordnen, statt alles gleichzeitig anzufassen. Das passt zur Logik der ersten 100 Tage: erst verstehen, dann wenige Vorhaben auswählen.\n- **Unternehmer:in im Netz:** Die DB InfraGO hat für ihr Netz keine Mitbewerber im üblichen Sinn und keinen Wachstumsauftrag wie ein Marktgeschäft. Übersetzt heißt die Rolle hier: die Strategie von InfraGO und Region in ein Arbeitsprogramm für Hagen bringen, Wirtschaftlichkeit und Verfügbarkeit verbessern und Digitalisierung, etwa Diagnose- und Zustandsdaten, für bessere Instandhaltung nutzen. „Kalkulierte Risiken“ gelten für Investitionen und Verfahren, nie für die Betriebssicherheit.\n- **Einordnung:** Die Verhaltensanker sind typisch für Kompetenzmodelle: plausibel, aber allgemein formuliert, und die Grenze zwischen benachbarten Ebenen ist oft unscharf. Belastbar werden sie erst durch die Art der Anwendung, etwa im strukturierten Interview mit konkreten Situationen. Die Rolle Unternehmer:in ist erkennbar auf Marktgeschäfte zugeschnitten und passt zum Infrastrukturbetrieb nur übersetzt. Die Zuordnung der Ebenen zu den Laufbahnstufen folgt der Broschüre; welche Ebene die neue Funktion hat, ist dort nicht ablesbar.",
+   "frage": "Welche Veränderung würde ich in Hagen im ersten Jahr selbst anstoßen – und könnte ich jemandem nachvollziehbar erklären, warum gerade diese nach Machbarkeit und Nutzen vorn liegt?",
+   "experiment": "**Eine Liste für die Veränder:in-Rolle.**\n1. Notiere alle Veränderungsideen, die du heute schon für Hagen im Kopf hast.\n2. Bewerte jede mit zwei Punktwerten von 1 bis 3: Machbarkeit und Nutzen.\n3. Streiche alles, was du vor Ende des ersten Quartals nicht anfangen solltest, weil du die Lage noch nicht kennst.\n4. Schreib zu den zwei verbleibenden Ideen je drei Stakeholder auf, die du dafür gewinnen müsstest, und prüfe die Liste nach den ersten Gesprächen im Januar erneut.",
+   "karten": [
+    {
+     "frage": "Welche drei Facetten hat die Rolle Veränder:in?",
+     "antwort": "Offenheit fördern, Veränderungsbedarf erkennen (inklusive Priorisieren nach Machbarkeit und Nutzen) und Veränderungen vorantreiben (besonders über Stakeholdermanagement, mit Ausdauer)."
+    },
+    {
+     "frage": "Was erwartet die Rolle Unternehmer:in von leitenden Führungskräften (Ebene 3)?",
+     "antwort": "Potenziale des eigenen Bereichs erkennen und nutzen, die Unternehmensstrategie für den eigenen Bereich übersetzen und konsequent danach handeln."
+    },
+    {
+     "frage": "Wie verändert sich die Veränder:in-Rolle über die Ebenen?",
+     "antwort": "Vom Mittragen und Unterstützen (Ebene 1–2) über Raum schaffen und Vorantreiben im eigenen Bereich (Ebene 3) bis zum Gestalten von Strukturen und Kultur (Ebene 4–5) und der Transformation von Konzern und Branche (Ebene 6)."
+    }
+   ]
+  },
+  {
+   "id": "drive-20261209-2",
+   "date": "2026-12-09",
+   "herkunft": "drive",
+   "reihe": {
+    "buch": "Neu in Führung",
+    "teil": 10,
+    "von": 11
+   },
+   "titel": "Delegieren in sieben Stufen – und Volls Schlusswort",
+   "quelle": {
+    "name": "Verena Voll – Neu in Führung: Praxisleitfaden für angehende Führungskräfte (bookboon, 2019), Kapitel 5.5 und Schlusswort",
+    "url": ""
+   },
+   "sprache": "de",
+   "kernaussage": "Delegieren kostet zuerst Zeit und Vertrauen, schafft aber Freiraum für Leitungsaufgaben und gibt Mitarbeitenden Verantwortung und Entscheidungsspielraum. Voll rechnet mit Widerstand auch bei attraktiven Aufgaben und empfiehlt, Gegenargumente vorher zu bedenken. Ihr Sieben-Stufen-Plan reicht von der Prüfung, ob Delegieren sinnvoll ist, bis zu Terminen und Kontrolle. Das Schlusswort fordert regelmäßige Selbstreflexion.",
+   "deutsch": "> **„Menschenführung ist an die Hand nehmen, ohne festzuhalten, und loslassen, ohne fallen zu lassen.“** – Wilma Thomalla, zitiert von Verena Voll\n\n## 🔗 Anschluss an Teil 9\nIn Teil 9 ging es um Feedback und SMARTe Ziele. Das letzte Werkzeug des Buchs ist das Delegieren; danach folgt Volls Schlusswort.\n\n## 🤔 Warum Delegieren schwerfällt (5.5)\nDelegieren heißt, eine Aufgabe **mit einem Verantwortungsbereich** zu übergeben, von Projekten bis zu Routinetätigkeiten. Voll nennt vier Gründe, warum Führungskräfte zögern:\n- **Selbermachen geht schneller:** Eine Person finden, überzeugen und einarbeiten kostet zuerst Zeit.\n- **Unsicherheit:** Wie gut erledigt der andere den Auftrag?\n- **Man weiß es selbst am besten:** was zu tun ist und wie das Ergebnis aussehen soll.\n- **Lieblingsaufgaben:** Die darf man behalten, aber eine Auswahl an Routinen und Verantwortungsbereichen muss abgegeben werden, damit Zeit für die neuen Aufgaben bleibt.\n\n**Auch Mitarbeitende zögern,** selbst bei interessanten Projekten: mehr Arbeit, Risiko zu scheitern, Skepsis gegenüber Neuem, oft ohne Bonus. Voll rät, empathisch zu planen und Gegenargumente vorher zu bedenken.\n\n**Argumente für die Übernahme:** Aufwertung von Stelle und Position · Entwicklungschance · eigener Gestaltungsspielraum · größere Erfolgserlebnisse · Zugang zu mehr Informationen · Mitsprache bei wichtigen Themen.\n\n## 🪜 Sieben Stufen für einen Delegationsauftrag\n| Stufe | Leitfragen |\n|---|---|\n| **1 Sinn und Risiken prüfen** | Was spricht dafür, was dagegen? Welche Risiken gibt es, wie beugt man vor? |\n| **2 Aufgabe beschreiben** | Was ist zu tun, mit welchem Ziel? Wie soll das Ergebnis aussehen? Welche Schwierigkeiten und Teilschritte gibt es? |\n| **3 Person auswählen** | Wer hat Qualifikation, Erfahrung und Wissen? Wer hat Zeit? Wem traue ich es zu? Wer kann unterstützen und einarbeiten? |\n| **4 Argumente vorbereiten** | Was macht Spaß, welche Chancen und Entwicklung bietet die Aufgabe? Welche Einwände sind zu erwarten, wie geht man darauf ein? **Kann dafür eine andere Aufgabe entfallen?** |\n| **5 Rahmen festlegen** | Was gibt die Führungskraft vor: ein fester Weg oder nur das Ziel? Was entscheidet der Mitarbeiter selbst? Welches Budget, und ab wann wird die Führungskraft einbezogen? |\n| **6 Informationen und Mittel** | Welche Informationen, Unterlagen, Werkzeuge oder Fahrzeuge braucht es? Ist Schulung oder Einarbeitung nötig? |\n| **7 Zeitplan und Kontrolle** | Beginn, Abschluss, Zwischentermine; wann und wie werden Zwischen- und Endergebnis geprüft? |\n\n**Wirkung laut Voll:** Gelungenes Delegieren stärkt Leistungsmotivation, Eigeninitiative, Verantwortungsbereitschaft und Beweglichkeit des Teams, signalisiert Vertrauen und schafft der Führungskraft Zeit für Leitungsaufgaben.\n\n## 🪞 Schlusswort\nVieles im Leitfaden würde man auch ohne Literatur aus dem Bauch heraus tun. Der Wert liegt in **Struktur und regelmäßiger Reflexion**. Voll gibt dafür Prüffragen mit:\n- Bin ich noch auf dem richtigen Kurs?\n- Setze ich die wichtigen Führungsaufgaben um?\n- Achte ich auf Feedback, Wertschätzung, Entwicklung und Unterstützung, Verbesserungen und Zusammenarbeit?\n- **Bin ich ein gesuchter Ansprechpartner für meine Mitarbeitenden?**",
+   "modul": "fk",
+   "bezug_ih": "- **Stufe 5 ist in der Instandhaltung die heikelste:** Viele Befugnisse lassen sich nicht frei delegieren. Fachliche Verantwortungen nach Regelwerk setzen Qualifikation und förmliche Bestellung voraus, und Pflichten im Arbeitsschutz werden nur schriftlich und an fachkundige Personen übertragen. Vor jeder Delegation also klären: Was darf ich übertragen, und was muss dokumentiert werden?\n- **Stufe 4 ernst nehmen:** Die Frage „Kann dafür eine andere Aufgabe entfallen?“ ist in einer ausgelasteten Instandhaltung der wichtigste Satz der Tabelle. Ohne sie ist Delegieren nur Mehrarbeit mit freundlicherem Namen. Einen Bonus als Anreiz gibt es für Tarifbeschäftigte meist nicht.\n- **Was als Leiter zu delegieren ist:** Als Leitung führst du vor allem Führungskräfte. Delegieren heißt dann: ganze Verantwortungsbereiche mit Ziel und Rahmen übergeben und Rückdelegation vermeiden, wenn Probleme ungelöst zurück auf deinen Tisch wandern.\n- **Mitbestimmung beachten:** Wird jemandem dauerhaft ein wesentlich anderer Aufgabenbereich übertragen, kann das eine Versetzung sein oder die Eingruppierung berühren; dann ist der Betriebsrat zu beteiligen.\n- **Einordnung:** Volls Plan ist eine solide Checkliste aus der Praxis ohne eigene Belege. Die Forschung zu ermächtigender Führung, zu der das Übertragen von Verantwortung gehört, findet positive Zusammenhänge mit Leistung und Engagement. Es fehlt der Hinweis auf die Rückdelegation, die Oncken und Wass 1974 als „Affe auf der Schulter“ beschrieben haben. Das Thomalla-Zitat ist auf Zitatseiten verbreitet, eine Originalquelle ist nicht nachgewiesen.",
+   "frage": "Welche Aufgabe mache ich heute noch selbst, nur weil es schneller geht – und wer in meinem Umfeld würde daran wachsen?",
+   "experiment": "**Eine Delegations-Inventur vor dem Wechsel.**\n1. Liste die Aufgaben auf, die du in deiner jetzigen Funktion regelmäßig selbst erledigst.\n2. Markiere die, die deine Nachfolge oder dein Team übernehmen kann, und prüfe bei jeder Volls Stufe 1: Was spricht dafür, was dagegen, welches Risiko?\n3. Wähle eine Aufgabe und gehe die Stufen 2 bis 7 schriftlich durch, besonders Stufe 5: Was entscheidet die Person selbst?\n4. Übergib sie noch im Dezember und vereinbare einen Zwischentermin vor deinem Wechsel.",
+   "karten": [
+    {
+     "frage": "Welche sieben Stufen hat Volls Delegationsplan?",
+     "antwort": "Sinn und Risiken prüfen, Aufgabe beschreiben, Person auswählen, Argumente vorbereiten, Rahmen festlegen, Informationen und Mittel klären, Zeitplan und Kontrolle festlegen."
+    },
+    {
+     "frage": "Was regelt Stufe 5 beim Delegieren?",
+     "antwort": "Was die Führungskraft vorgibt (fester Weg oder nur Ziel), was die Person selbst entscheidet und über welches Budget sie verfügt, bevor die Führungskraft einbezogen wird."
+    },
+    {
+     "frage": "Welche Prüffragen gibt Voll im Schlusswort mit?",
+     "antwort": "Bin ich auf Kurs? Setze ich die wichtigen Führungsaufgaben um? Achte ich auf Feedback, Wertschätzung, Entwicklung, Verbesserung und Zusammenarbeit? Bin ich ein gesuchter Ansprechpartner?"
+    }
+   ]
+  },
   {
    "id": "drive-20261208-1",
    "date": "2026-12-08",
