@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:58:34.313Z",
+ "updated": "2026-12-10T19:47:18.479Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-9e1452c7bf",
+     "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
+     "date": "2026-12-10T04:56:49.000Z",
+     "duration": 506,
+     "audio": "https://audio.podigee-cdn.net/2663849-m-a7fd454e16caf770ff0d27ad5c0881c1.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2263-spd-manuela-schwesig-will-chefin-werden-geldpolitik-fed-erhoht-leitzins-trotz-trumps-einspruch",
+     "desc": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht."
+    },
+    {
      "id": "morningbriefing-8c50630ac5",
      "title": "Der CDU bleiben jetzt zwei Jahre Zeit, sich neu zu erfinden",
      "date": "2026-12-09T04:56:23.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2657647-m-3b17b1f2b0eb00dab57a05b3a5196714.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2259-nvidia-huang-sagt-vor-dem-senat-aus-sicherheit-das-gefahrlichste-tool-des-internets",
      "desc": "Der Nvidia-Chef muss sich drei Stunden von den Senatoren befragen lassen. Er gibt sich unwissend, demütig – und schwingt sich dann zu einem Versprechen auf."
-    },
-    {
-     "id": "morningbriefing-0bacb19592",
-     "title": "Energiepolitik: Gas wird teurer, Sprit kaum billiger",
-     "date": "2026-12-03T04:52:12.000Z",
-     "duration": 494,
-     "audio": "https://audio.podigee-cdn.net/2657646-m-379908bf517d82df4ffabc221542abc5.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2258-energiepolitik-gas-wird-teurer-sprit-kaum-billiger",
-     "desc": "Sprit zu teuer, Gas zu knapp – und politische Antworten, die das Gegenteil des Versprochenen erreichen. Die Energiepolitik ist eine weitere Schwachstelle von Schwarz-Rot."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-6cdf2c70ad",
+     "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+     "date": "2026-12-10T11:03:51.000Z",
+     "duration": 1487,
+     "audio": "https://audio.hbr.org/ideacast/20261209142151_430453-InnovationSummit2026_IDEO_sMikePengonHowtoLeadInnovation.mp3",
+     "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+     "desc": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower experimentation, and how they nurture the beliefs and behaviors that drive innovation. The November 12 Innovation Summit brought together business leaders and leading thinkers to examine how companies can innovate at speed, rethink how their organizations work in the AI era, and translate new ideas and technologies into business results. Our next virtual event is the 2027 Strategy Summit, happening on February 11. You …"
+    },
     {
      "id": "ideacast-afb1270f2a",
      "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20261005143601_459117-OptimismIsNowanEssentialLeadershipSkill.mp3",
      "link": "https://hbr.org/podcast/2026/10/optimism-is-now-an-essential-leadership-skill",
      "desc": "Optimism isn’t about ignoring problems or pretending everything will work out. It’s about acknowledging challenges while believing that your actions can still make a difference. Psychologist and researcher Michelle Gielan says leaders can cultivate that mindset in themselves and their teams and argues that, when they do, it creates a powerful performance advantage. Drawing on an 11-year dataset of more than 25,000 business professionals, she shares research linking optimism to higher productivity, sales, engagement, and lower burnout. She explains how leaders can use techniques like “power …"
-    },
-    {
-     "id": "ideacast-f42d6e11c3",
-     "title": "How AI Is Changing Innovation: Why Speed Alone Isn’t a Strategy",
-     "date": "2026-10-01T12:04:26.000Z",
-     "duration": 1672,
-     "audio": "https://audio.hbr.org/ideacast/20260930152004_957489-HowAIIsChangingInnovation_WhySpeedAloneIsn_taStrategy.mp3",
-     "link": "https://hbr.org/podcast/2026/10/how-ai-is-changing-innovation-why-speed-alone-isnt-a-strategy",
-     "desc": "AI is making it faster and cheaper than ever to turn ideas into prototypes, products, and businesses—but that abundance creates new challenges for leaders. In episode 3 of a special four-part series on how AI is changing leadership, we look at the ways industry leaders are using AI to truly gain a competitive edge and innovate for the future. Cisco Chief Product Officer Jeetu Patel explains how AI is changing the pace and nature of innovation, why human judgment and taste become more important when everyone has access to the same tools, and how companies can use AI to tackle problems they c…"
     }
    ]
   }
