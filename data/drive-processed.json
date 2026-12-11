@@ -355,9 +355,9 @@
    "h": "2fde8bb35b3d",
    "titel": "neu-in-fhrung.pdf",
    "buch": "Verena Voll – Neu in Führung: Praxisleitfaden für angehende Führungskräfte (bookboon, 2019)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-11-26",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-11",
    "plan": [
     {
      "teil": 1,
@@ -423,9 +423,10 @@
      "teil": 11,
      "thema": "Synthese: der Leitfaden im Überblick, Transfer in den Antritt in Hagen, offene Fragen",
      "kapitel": "gesamt",
-     "impuls": null
+     "impuls": "drive-20261211-1"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-11"
   },
   {
    "h": "63dab5759d4f",
@@ -480,7 +481,7 @@
    "buch": "Andreas Käter, Lutz Passow – Menschorientierte Transformation (bookboon, 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-12-02",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "plan": [
     {
      "teil": 1,
@@ -522,7 +523,7 @@
      "teil": 7,
      "thema": "Weg zur agilen Organisation II: Kanban und Stand-up, Muster brechen, externe Begleitung und Zukunftsteam, Mindset",
      "kapitel": "6.5–6.8",
-     "impuls": null
+     "impuls": "drive-20261211-2"
     },
     {
      "teil": 8,
