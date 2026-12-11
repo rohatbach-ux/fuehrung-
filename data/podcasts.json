@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:47:18.479Z",
+ "updated": "2026-12-11T20:58:34.153Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-e193962cf2",
+     "title": "Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
+     "date": "2026-12-11T04:59:13.000Z",
+     "duration": 465,
+     "audio": "https://audio.podigee-cdn.net/2663850-m-d522fe20daabc81fb8158f04d5f4f416.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2264-wirtschaft-die-zwei-wirklichkeiten-der-deutschen",
+     "desc": "Die deutsche Wirtschaft lebt in zwei Wirklichkeiten gleichzeitig: Hier ein marodes Land in Stagnation, dort die Hochburg für Zukunftsindustrien. Zwischen beiden fehlt eine entscheidende Sache."
+    },
+    {
      "id": "morningbriefing-9e1452c7bf",
      "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
      "date": "2026-12-10T04:56:49.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2657648-m-292cdd6701e07041c7d2c901aaa709b3.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2260-das-ende-der-35-stunden-woche-ist-erst-der-anfang-der-zumutungen",
      "desc": "Bei Mercedes müssen sie künftig wieder mehr arbeiten. Begrenzt sein soll das Ganze bis Ende 2031. Darauf sollte man sich besser nicht verlassen."
-    },
-    {
-     "id": "morningbriefing-59dfd40c9d",
-     "title": "Nvidia: Huang sagt vor dem Senat aus / Sicherheit: Das gefährlichste Tool des Internets",
-     "date": "2026-12-04T04:59:41.000Z",
-     "duration": 487,
-     "audio": "https://audio.podigee-cdn.net/2657647-m-3b17b1f2b0eb00dab57a05b3a5196714.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2259-nvidia-huang-sagt-vor-dem-senat-aus-sicherheit-das-gefahrlichste-tool-des-internets",
-     "desc": "Der Nvidia-Chef muss sich drei Stunden von den Senatoren befragen lassen. Er gibt sich unwissend, demütig – und schwingt sich dann zu einem Versprechen auf."
     }
    ]
   },
