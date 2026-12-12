@@ -545,7 +545,7 @@
    "buch": "Deutsche Bahn AG – Das DB Rollenmodell (Broschüre, Stand Juni 2022)",
    "status": "in_arbeit",
    "begonnen": "2026-12-07",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-12",
    "plan": [
     {
      "teil": 1,
@@ -569,7 +569,7 @@
      "teil": 4,
      "thema": "Ergebnismanager:in (Zielabweichung erkennen, zielorientiert handeln, Wirksamkeit sichern) und Coach (Verantwortung fördern, Entwicklung fördern, motivierendes Arbeitsklima) mit Levels",
      "kapitel": "S. 20–23",
-     "impuls": null
+     "impuls": "drive-20261212-2"
     },
     {
      "teil": 5,
@@ -590,6 +590,49 @@
      "impuls": null
     }
    ]
+  },
+  {
+   "h": "d431a58247c0",
+   "titel": "20230501_Lean_Exzellenz_Kurzvorstellung_1von2.pdf",
+   "buch": "Deutsche Bahn AG, T-Ressort – Lean Exzellenz: Kurzvorstellung (Foliensatz, Stand 01.05.2023)",
+   "teile": [
+    "aaa22c0ea3d6"
+   ],
+   "status": "in_arbeit",
+   "begonnen": "2026-12-12",
+   "zuletzt": "2026-12-12",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Starke Schiene als Anlass, die Lean denkende DB in drei Kreisen (führen, handeln, Abläufe) mit Folie 21, drei Leitfragen, Befund aus drei Analysesichten, Lean und DB Exzellenz, Von-hin-zu (Silo/Prozess, reparierend/lernend, Task Force/Linie)",
+     "kapitel": "Folien 1–6, 21–24",
+     "impuls": "drive-20261212-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Führungsexzellenz als Basis der Prozessexzellenz, Performance Management, fünf Führungsaufgaben (Regelkommunikation, strukturierte Problemlösung, Prozesse bestätigen, kontinuierlich verbessern, Mitarbeitende befähigen), Rolle der Führungskraft als Treiber",
+     "kapitel": "Folien 7–8, 15",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Kernelemente: zwölf Einstiegsprinzipien in drei Feldern, sieben Bausteine mit 39 Prinzipien, Standardvorgehen in fünf Phasen, Exzellenz-Assessment mit fünf Reifegraden und vier Dimensionen",
+     "kapitel": "Folien 9–12",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Lernpfad (Einstieg, Kenner, Könner) und Formate, Kompass in „meine Leistung“, Exzellenz-Board und Informationswege, Zeitleiste 2017–2026 von OPEX bis Regelorganisation",
+     "kapitel": "Folien 13–20",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "aaa22c0ea3d6",
+   "status": "uebersprungen",
+   "grund": "teil",
+   "hauptbuch": "d431a58247c0"
   }
  ]
 }
