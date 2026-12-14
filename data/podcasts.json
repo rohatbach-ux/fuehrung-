@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:58:34.153Z",
+ "updated": "2026-12-14T21:00:06.099Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-f8045ad829",
+     "title": "G20: Gipfel der Nebensächlichkeiten / SPD: Die verzweifelte Suche nach einem Chef",
+     "date": "2026-12-14T04:54:22.000Z",
+     "duration": 517,
+     "audio": "https://audio.podigee-cdn.net/2663851-m-92acaa81307214cd51a5058e5643e9a7.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2265-g20-gipfel-der-nebensachlichkeiten-spd-die-verzweifelte-suche-nach-einem-chef",
+     "desc": "Ab heute treffen sich die Staats- und Regierungschefs der großen Industrie- und Schwellenländer in Miami. Erwartungen gibt es wenige, dafür um so mehr Konflikte."
+    },
+    {
      "id": "morningbriefing-e193962cf2",
      "title": "Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
      "date": "2026-12-11T04:59:13.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2663847-m-fabe048075cb2e49c5089a282a9f5f88.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2261-sachsen-anhalt-wenn-demokratie-nicht-mehr-uberzeugt-ukrainekrieg-russlands-verzweiflungskampf",
      "desc": "Auf den letzten Metern könnte die lange als sicher geglaubte Wahl des ersten AfD‑Ministerpräsidenten noch scheitern. Das wäre ein Segen fürs Land – aber leider nicht die Lösung des Problems."
-    },
-    {
-     "id": "morningbriefing-7ca4fb7f61",
-     "title": "Das Ende der 35-Stunden-Woche ist erst der Anfang der Zumutungen",
-     "date": "2026-12-07T04:56:41.000Z",
-     "duration": 499,
-     "audio": "https://audio.podigee-cdn.net/2657648-m-292cdd6701e07041c7d2c901aaa709b3.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2260-das-ende-der-35-stunden-woche-ist-erst-der-anfang-der-zumutungen",
-     "desc": "Bei Mercedes müssen sie künftig wieder mehr arbeiten. Begrenzt sein soll das Ganze bis Ende 2031. Darauf sollte man sich besser nicht verlassen."
     }
    ]
   },
