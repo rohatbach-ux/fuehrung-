@@ -479,9 +479,9 @@
    "h": "1a943a7c54e7",
    "titel": "menschorientierte-transformation.pdf",
    "buch": "Andreas Käter, Lutz Passow – Menschorientierte Transformation (bookboon, 2019)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-02",
-   "zuletzt": "2026-12-13",
+   "zuletzt": "2026-12-14",
    "plan": [
     {
      "teil": 1,
@@ -535,9 +535,10 @@
      "teil": 9,
      "thema": "Synthese: Kernideen, Transfer in die Instandhaltung, offene Fragen",
      "kapitel": "–",
-     "impuls": null
+     "impuls": "drive-20261214-2"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-14"
   },
   {
    "h": "3edd0f560257",
@@ -545,7 +546,7 @@
    "buch": "Deutsche Bahn AG – Das DB Rollenmodell (Broschüre, Stand Juni 2022)",
    "status": "in_arbeit",
    "begonnen": "2026-12-07",
-   "zuletzt": "2026-12-12",
+   "zuletzt": "2026-12-14",
    "plan": [
     {
      "teil": 1,
@@ -575,7 +576,7 @@
      "teil": 5,
      "thema": "Vernetzer:in (System verstehen, Kooperation fördern, Synergien schaffen) und Konfliktlöser:in (Kritisches erkennen, Konflikte eingehen, Dialogkultur stärken) mit Levels",
      "kapitel": "S. 24–27",
-     "impuls": null
+     "impuls": "drive-20261214-1"
     },
     {
      "teil": 6,
