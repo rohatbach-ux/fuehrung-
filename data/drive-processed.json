@@ -601,7 +601,7 @@
    ],
    "status": "in_arbeit",
    "begonnen": "2026-12-12",
-   "zuletzt": "2026-12-13",
+   "zuletzt": "2026-12-15",
    "plan": [
     {
      "teil": 1,
@@ -619,7 +619,7 @@
      "teil": 3,
      "thema": "Kernelemente: zwölf Einstiegsprinzipien in drei Feldern, sieben Bausteine mit 39 Prinzipien, Standardvorgehen in fünf Phasen, Exzellenz-Assessment mit fünf Reifegraden und vier Dimensionen",
      "kapitel": "Folien 9–12",
-     "impuls": null
+     "impuls": "drive-20261215-2"
     },
     {
      "teil": 4,
@@ -634,6 +634,58 @@
    "status": "uebersprungen",
    "grund": "teil",
    "hauptbuch": "d431a58247c0"
+  },
+  {
+   "h": "23d235dfb3c8",
+   "titel": "mitarbeitergesprache-erfolgreich-und-sicher-fuhren.pdf",
+   "buch": "Marco De Micheli – Mitarbeitergespräche erfolgreich und sicher führen (bookboon, 1. Auflage 2015)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-15",
+   "zuletzt": "2026-12-15",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Vorbereitung und Aufbau: fünf Gesprächsphasen, fünf Hürden der Kommunikation, schriftliche Vorbereitung, Zeit und Rahmen, Vorgehensplan, Gesprächsziele, Watzlawick, 13 Analysefragen, Vorbereitungscheckliste und -blatt, Techniken für Klarheit",
+     "kapitel": "1–2",
+     "impuls": "drive-20261215-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Regeln im Gespräch: negative Emotionen vorwegnehmen, Killerphrasen, Schlüsselbegriffe, Konfliktlösung und Gesprächsförderung in drei Schritten, Unsicherheit sicher kommunizieren, Humor, messbare Vereinbarungen, Ich-Botschaften, einschränkende Wiederholung, Beziehungs- und Sachebene, Auswertung, Pausen",
+     "kapitel": "3",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Anerkennung, Zuhören und Sprache: Regeln wirksamen Lobs, aktives Zuhören und Verständlichmacher, Wünsche äußern, Visualisieren, Abschluss, präzise Sprache und sachliche Kritik, Small Talk, zurückhaltende Mitarbeitende, Interesse als Motivation",
+     "kapitel": "4–6",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Konfliktgespräche: Sache statt Person, Sollen-Können-Wollen, Verhaltens-Feedback in drei Schritten, Wie statt Warum, Fünf-Minuten-Coaching, Ablauf der Konfliktbewältigung, Umgang mit Aggression, Konfliktauslagerung nach Schulz von Thun, positives Umdeuten, Selbstprüfung vor Kritik",
+     "kapitel": "7",
+     "impuls": null
+    },
+    {
+     "teil": 5,
+     "thema": "Arten von Mitarbeitergesprächen: neunzehn Gesprächsarten von Zielvereinbarung bis Austritt, Übersicht nach Zweck, Gefahr der Alibiübung, Balance positiver und kritischer Anlässe, Jahresgespräch",
+     "kapitel": "8",
+     "impuls": null
+    },
+    {
+     "teil": 6,
+     "thema": "Feedback: sieben Wirkungen, sieben Regeln, selbstvertrauensstärkendes Feedback, Fehler, Feedback annehmen, Feedback von unten nach oben mit Fragen, Regeltafel",
+     "kapitel": "9",
+     "impuls": null
+    },
+    {
+     "teil": 7,
+     "thema": "Synthese: Kernideen, Transfer in die Gesprächspraxis der Instandhaltung, offene Fragen",
+     "kapitel": "gesamt",
+     "impuls": null
+    }
+   ]
   }
  ]
 }
