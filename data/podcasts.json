@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:00:06.099Z",
+ "updated": "2026-12-16T00:27:20.027Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-3d75712bc8",
+     "title": "Anleihen: Unternehmen leihen sich Rekordsummen",
+     "date": "2026-12-15T04:57:33.000Z",
+     "duration": 547,
+     "audio": "https://audio.podigee-cdn.net/2668386-m-1b612324e688198677119b4353a9d918.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2266-anleihen-unternehmen-leihen-sich-rekordsummen",
+     "desc": "Unternehmen werden im kommenden Jahr Anleihen in Rekordhöhe begeben. Vor allem eine Branche fragt Geld nach - und stellt den Schuldenmarkt auf eine Bewährungsprobe."
+    },
+    {
      "id": "morningbriefing-f8045ad829",
      "title": "G20: Gipfel der Nebensächlichkeiten / SPD: Die verzweifelte Suche nach einem Chef",
      "date": "2026-12-14T04:54:22.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2663848-m-27e9f1fdecb5c6c30d26f0529c79b51e.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2262-der-cdu-bleiben-jetzt-zwei-jahre-zeit-sich-neu-zu-erfinden",
      "desc": "Der AfD-Erfolg von Magdeburg ist schwer zu entschuldigen, aber leicht zu begründen. Im Mittelpunkt steht das Scheitern von Union und SPD. Dagegen hilft nur ein Bruch mit alten Ritualen."
-    },
-    {
-     "id": "morningbriefing-c497ef671b",
-     "title": "Sachsen-Anhalt: Wenn Demokratie nicht mehr überzeugt / Ukrainekrieg: Russlands Verzweiflungskampf",
-     "date": "2026-12-08T04:51:16.000Z",
-     "duration": 549,
-     "audio": "https://audio.podigee-cdn.net/2663847-m-fabe048075cb2e49c5089a282a9f5f88.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2261-sachsen-anhalt-wenn-demokratie-nicht-mehr-uberzeugt-ukrainekrieg-russlands-verzweiflungskampf",
-     "desc": "Auf den letzten Metern könnte die lange als sicher geglaubte Wahl des ersten AfD‑Ministerpräsidenten noch scheitern. Das wäre ein Segen fürs Land – aber leider nicht die Lösung des Problems."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-e0c0471409",
+     "title": "How Chatbots Can Build Brand Loyalty—or Break It",
+     "date": "2026-12-15T11:04:56.000Z",
+     "duration": 1886,
+     "audio": "https://audio.hbr.org/ideacast/20261211141520_800724-HowChatbotsCanBuildBrandLoyaltyorBreakIt.mp3",
+     "link": "https://hbr.org/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
+     "desc": "Chatbots are everywhere, from dating sites to financial institutions to stationary stores. When thoughtfully designed, they can embody the voice of a brand, deepen a company’s relationship with customers, and improve the bottom line. But that requires companies to think beyond standard AI customer service agents and consider if an advisor, coach, or guide chatbot might be a better choice. Julian De Freitas, an assistant professor of marketing at Harvard Business School, shares examples of chatbots that have succeeded and failed and explains how to design an effective one. He also offers adv…"
+    },
     {
      "id": "ideacast-6cdf2c70ad",
      "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20261007153151_181590-HowAIIsChangingStrategy_RethinkingWhatYourBusinessIsDesignedtoDo.mp3",
      "link": "https://hbr.org/podcast/2026/10/how-ai-is-changing-strategy-rethinking-what-your-business-is-designed-to-do",
      "desc": "AI is advancing so quickly that companies can’t afford to treat it as simply another productivity tool; it is fundamentally reshaping strategy. In this final episode of our special four-part series on how AI is changing leadership, Wharton professor and AI expert Ethan Mollick explains why leaders need to rethink what their organizations are designed to do—and how work gets done. He discusses how AI agents are changing the role of managers, why companies need to experiment rather than wait for proven playbooks, and how leaders can create competitive advantage when everyone has access to the…"
-    },
-    {
-     "id": "ideacast-1e60fd37ce",
-     "title": "Optimism Is Now an Essential Leadership Skill",
-     "date": "2026-10-06T11:03:02.000Z",
-     "duration": 1766,
-     "audio": "https://audio.hbr.org/ideacast/20261005143601_459117-OptimismIsNowanEssentialLeadershipSkill.mp3",
-     "link": "https://hbr.org/podcast/2026/10/optimism-is-now-an-essential-leadership-skill",
-     "desc": "Optimism isn’t about ignoring problems or pretending everything will work out. It’s about acknowledging challenges while believing that your actions can still make a difference. Psychologist and researcher Michelle Gielan says leaders can cultivate that mindset in themselves and their teams and argues that, when they do, it creates a powerful performance advantage. Drawing on an 11-year dataset of more than 25,000 business professionals, she shares research linking optimism to higher productivity, sales, engagement, and lower burnout. She explains how leaders can use techniques like “power …"
     }
    ]
   }
