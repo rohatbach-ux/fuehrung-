@@ -544,9 +544,9 @@
    "h": "3edd0f560257",
    "titel": "DB Rollenmodell_Aug2022_Broschüre deutsch (1).pdf",
    "buch": "Deutsche Bahn AG – Das DB Rollenmodell (Broschüre, Stand Juni 2022)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-07",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-17",
    "plan": [
     {
      "teil": 1,
@@ -588,9 +588,10 @@
      "teil": 7,
      "thema": "Synthese: Rollenprofil für die Leitung der Instandhaltung, Abgleich mit den anderen Reihen, offene Fragen",
      "kapitel": "gesamt",
-     "impuls": null
+     "impuls": "drive-20261217-2"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-17"
   },
   {
    "h": "d431a58247c0",
@@ -599,9 +600,9 @@
    "teile": [
     "aaa22c0ea3d6"
    ],
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-12",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-17",
    "plan": [
     {
      "teil": 1,
@@ -625,9 +626,10 @@
      "teil": 4,
      "thema": "Lernpfad (Einstieg, Kenner, Könner) und Formate, Kompass in „meine Leistung“, Exzellenz-Board und Informationswege, Zeitleiste 2017–2026 von OPEX bis Regelorganisation",
      "kapitel": "Folien 13–20",
-     "impuls": null
+     "impuls": "drive-20261217-1"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-17"
   },
   {
    "h": "aaa22c0ea3d6",
