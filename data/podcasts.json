@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:27:16.730Z",
+ "updated": "2026-12-17T11:00:15.154Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-2b75c98de0",
+     "title": "Das Problem des Kanzlers ist jetzt die SPD, nicht die AfD",
+     "date": "2026-12-17T04:54:11.000Z",
+     "duration": 531,
+     "audio": "https://audio.podigee-cdn.net/2668388-m-2ea9619365e88153001de7db604c1f08.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2268-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd",
+     "desc": "Manuela Schwesig wird mit dem Langzeitfunktionär Hubertus Heil eine Doppelspitze der Sozialdemokraten bilden. Inhaltlich ist das keine überzeugende Lösung – machtpolitisch schon."
+    },
+    {
      "id": "morningbriefing-c5295edefc",
      "title": "Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
      "date": "2026-12-16T05:02:37.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2663850-m-d522fe20daabc81fb8158f04d5f4f416.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2264-wirtschaft-die-zwei-wirklichkeiten-der-deutschen",
      "desc": "Die deutsche Wirtschaft lebt in zwei Wirklichkeiten gleichzeitig: Hier ein marodes Land in Stagnation, dort die Hochburg für Zukunftsindustrien. Zwischen beiden fehlt eine entscheidende Sache."
-    },
-    {
-     "id": "morningbriefing-9e1452c7bf",
-     "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
-     "date": "2026-12-10T04:56:49.000Z",
-     "duration": 506,
-     "audio": "https://audio.podigee-cdn.net/2663849-m-a7fd454e16caf770ff0d27ad5c0881c1.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2263-spd-manuela-schwesig-will-chefin-werden-geldpolitik-fed-erhoht-leitzins-trotz-trumps-einspruch",
-     "desc": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht."
     }
    ]
   },
