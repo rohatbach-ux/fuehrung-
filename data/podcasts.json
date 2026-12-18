@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:00:15.154Z",
+ "updated": "2026-12-18T10:37:03.710Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-9ab7ae2695",
+     "title": "Industrie: Die Wut des Martin Herrenknecht / USA: Der Machtverlust des Donald Trump",
+     "date": "2026-12-18T04:54:06.000Z",
+     "duration": 508,
+     "audio": "https://audio.podigee-cdn.net/2668389-m-68873da6cf2c82c49b06c3bc8a2d0abb.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2269-industrie-die-wut-des-martin-herrenknecht-usa-der-machtverlust-des-donald-trump",
+     "desc": "Nirgends wird der Reformstau der Bundesregierung so deutlich sichtbar wie in der mittelständischen Industrie. Eine einfache Rechnung macht vor, warum Deutschland den Anschluss verliert."
+    },
+    {
      "id": "morningbriefing-2b75c98de0",
      "title": "Das Problem des Kanzlers ist jetzt die SPD, nicht die AfD",
      "date": "2026-12-17T04:54:11.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2663851-m-92acaa81307214cd51a5058e5643e9a7.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2265-g20-gipfel-der-nebensachlichkeiten-spd-die-verzweifelte-suche-nach-einem-chef",
      "desc": "Ab heute treffen sich die Staats- und Regierungschefs der großen Industrie- und Schwellenländer in Miami. Erwartungen gibt es wenige, dafür um so mehr Konflikte."
-    },
-    {
-     "id": "morningbriefing-e193962cf2",
-     "title": "Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
-     "date": "2026-12-11T04:59:13.000Z",
-     "duration": 465,
-     "audio": "https://audio.podigee-cdn.net/2663850-m-d522fe20daabc81fb8158f04d5f4f416.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2264-wirtschaft-die-zwei-wirklichkeiten-der-deutschen",
-     "desc": "Die deutsche Wirtschaft lebt in zwei Wirklichkeiten gleichzeitig: Hier ein marodes Land in Stagnation, dort die Hochburg für Zukunftsindustrien. Zwischen beiden fehlt eine entscheidende Sache."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-6bcf62993c",
+     "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+     "date": "2026-12-17T12:03:20.000Z",
+     "duration": 1788,
+     "audio": "https://audio.hbr.org/ideacast/20261211142040_508848-InnovationSummit2026_LumenTechnologies_KateJohnsononReinventingInfrastructurefortheAIEra.mp3",
+     "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+     "desc": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Kate Johnson, CEO of Lumen Technologies, talks with Adi Ignatius about driving enterprise-scale change, building strategic partnerships, and creating durable competitive advantage in a rapidly evolving technology landscape. The November 12 Innovation Summit brought together business leaders and leading thinkers to examine how companies can innovate at speed, rethink how their organizations work in the AI era, and translate new ideas and technologies into business results. Our next virtual event is the 2027 Strategy Sum…"
+    },
     {
      "id": "ideacast-e0c0471409",
      "title": "How Chatbots Can Build Brand Loyalty—or Break It",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20261012152442_986082-WhyGreatTeamsDon_tNeedtoLikeEachOther.mp3",
      "link": "https://hbr.org/podcast/2026/10/why-great-teams-dont-need-to-like-each-other",
      "desc": "What makes a great team? It might have less to do with whether colleagues like one another and more to do with whether they’re aligned on a shared purpose. Organizational psychologist and Wharton professor Adam Grant says leaders can build stronger connections at work, foster productive conflict, and create cultures where people feel empowered to speak up. He explains why task cohesion matters more than social cohesion, how to turn differences into a competitive advantage, and why leaders should reward people who challenge the status quo; and also shares practical ways to rethink onboarding…"
-    },
-    {
-     "id": "ideacast-5565d0da85",
-     "title": "How AI Is Changing Strategy: Rethinking What Your Business Is Designed to Do",
-     "date": "2026-10-08T12:04:20.000Z",
-     "duration": 1999,
-     "audio": "https://audio.hbr.org/ideacast/20261007153151_181590-HowAIIsChangingStrategy_RethinkingWhatYourBusinessIsDesignedtoDo.mp3",
-     "link": "https://hbr.org/podcast/2026/10/how-ai-is-changing-strategy-rethinking-what-your-business-is-designed-to-do",
-     "desc": "AI is advancing so quickly that companies can’t afford to treat it as simply another productivity tool; it is fundamentally reshaping strategy. In this final episode of our special four-part series on how AI is changing leadership, Wharton professor and AI expert Ethan Mollick explains why leaders need to rethink what their organizations are designed to do—and how work gets done. He discusses how AI agents are changing the role of managers, why companies need to experiment rather than wait for proven playbooks, and how leaders can create competitive advantage when everyone has access to the…"
     }
    ]
   }
