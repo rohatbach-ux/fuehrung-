@@ -643,7 +643,7 @@
    "buch": "Marco De Micheli – Mitarbeitergespräche erfolgreich und sicher führen (bookboon, 1. Auflage 2015)",
    "status": "in_arbeit",
    "begonnen": "2026-12-15",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-18",
    "plan": [
     {
      "teil": 1,
@@ -661,7 +661,7 @@
      "teil": 3,
      "thema": "Anerkennung, Zuhören und Sprache: Regeln wirksamen Lobs, aktives Zuhören und Verständlichmacher, Wünsche äußern, Visualisieren, Abschluss, präzise Sprache und sachliche Kritik, Small Talk, zurückhaltende Mitarbeitende, Interesse als Motivation",
      "kapitel": "4–6",
-     "impuls": null
+     "impuls": "drive-20261218-2"
     },
     {
      "teil": 4,
@@ -684,6 +684,58 @@
     {
      "teil": 7,
      "thema": "Synthese: Kernideen, Transfer in die Gesprächspraxis der Instandhaltung, offene Fragen",
+     "kapitel": "gesamt",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "d0d9a9c1e8d9",
+   "titel": "get-ready-to-lead-impulse.pdf",
+   "buch": "Daniel Feigenbutz – Get Ready to Lead: Impulse für etablierte und zukünftige Führungskräfte (bookboon, 1. Auflage 2019)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-18",
+   "zuletzt": "2026-12-18",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Vorwort und Einführung: Führung als Haltung, Umfragezahlen zu Bindung und Kündigung (Gallup 2016, iga.Barometer 2016, „Deutschland führt“ 2013), Gründe für schlechte Führung, Umfeld statt Druck; Wofür statt Warum: Bedürfnisse und Strategien, was möglich wird, worauf verzichtet wird; Verhältnis von Fach- und Führungsarbeit",
+     "kapitel": "2–4, Einstieg 5.1",
+     "impuls": "drive-20261218-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Aufgaben I – Menschen und Klarheit: Blick für Gesundheit und Präsentismus, Eigenverantwortung fördern, klare Vorgaben mit sieben Punkten nach Brüggemeier und geteilter Erfolgsverantwortung, Mitarbeiter entwickeln, Potenziale einbinden, überlebbare Fehler nach Brandl, Vorbild sein, Ziele transportieren, Zusammenhänge erläutern, Konflikte und Veränderungen moderieren (Glasl), Kreativität fördern (Walt-Disney-Methode)",
+     "kapitel": "5.1 (Teil)",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Aufgaben II – System und Steuerung: Feststehendes in Frage stellen, Komplexität reduzieren, Kompliziertes vereinfachen, relevante Kennzahlen (auch Krankheitsquote, Resturlaub, Überstunden, Ampel), Qualitätsmanagement mit PDCA, Rahmenbedingungen optimieren, Ressourcen steuern, Risikomanagement, Transaktionskosten senken, Zusammenarbeit organisieren; Selbsteinschätzung nach Relevanz und Ist",
+     "kapitel": "5.1 (Teil), 5.1.1",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Zweiundzwanzig Fähigkeiten: u. a. Durchsetzungsfähigkeit, eigene Grenzen, Entscheidungsfreude und Kompetenzrahmen, Fehler eingestehen (Coveys Beziehungskonto), logisches Denken, Metaebene, Netzwerken, politisches Gespür (Betriebsrat zuerst), Eisenhower-Matrix, Ruhe ausstrahlen, Spannungen aushalten, Erreichbarkeit statt Open Door, verständlich kommunizieren, vorausschauend handeln; Selbstreflexion",
+     "kapitel": "5.2",
+     "impuls": null
+    },
+    {
+     "teil": 5,
+     "thema": "Vierzehn Werte von Aufrichtigkeit statt Authentizität bis Wertschätzung durch Dank statt Urteil, persönliche Top 3; schöne und unschöne Seiten der Führung: Gestaltungsspielraum, Netzwerk nach oben, Flurfunk, unangenehme Gespräche, Kündigungen, Allparteilichkeit",
+     "kapitel": "5.3, 6",
+     "impuls": null
+    },
+    {
+     "teil": 6,
+     "thema": "Vorbereitet sein und die ersten 100 Tage: Haltung klären, keine Best-Practice-Rezepte, Weiterentwicklung mit acht Unterstützungsquellen (Mitarbeitende, Kollegen, Literatur, Mentoring, Seminare, Coaching, Therapie, Freunde und Familie); Augenhöhe, vermeiden (Statusgehabe, schnelle Veränderungen, vorschnelle Zusagen), tun (Stabilität, erstes Teammeeting, Einzelgespräche zu Erwartungen und Grenzen, Stellvertretung, Selbstfürsorge); Fazit und Literaturliste",
+     "kapitel": "7–10",
+     "impuls": null
+    },
+    {
+     "teil": 7,
+     "thema": "Synthese: Kernideen, Transfer in den Start als Leiter der Instandhaltung, Abgleich mit den anderen Reihen, offene Fragen",
      "kapitel": "gesamt",
      "impuls": null
     }
