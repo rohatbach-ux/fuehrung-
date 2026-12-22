@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:54:51.087Z",
+ "updated": "2026-12-22T11:42:32.608Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-d26e8529d0",
+     "title": "Brüssel streitet, Peking plant",
+     "date": "2026-12-22T05:02:26.000Z",
+     "duration": 464,
+     "audio": "https://audio.podigee-cdn.net/2668391-m-936eaea0a61d3cb14b57014da12f4263.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2271-brussel-streitet-peking-plant",
+     "desc": "Die EU-Staaten streiten weiter um Made-in-Europe-Regeln. China baut dagegen gezielt Weltmarktführer auf. Bei Windturbinen kommen heute schon 80 Prozent der weltweit neu installierten Anlagen aus China."
+    },
+    {
      "id": "morningbriefing-497d30c5eb",
      "title": "Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
      "date": "2026-12-21T04:42:28.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2668387-m-1665bb7743efcfa7cf97bea496340c1f.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2267-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems",
      "desc": "Eine Expertenkommission schlägt 76 Punkte vor, um das Gesundheitssystem besser zu machen. Doch klar scheint auch: Günstiger wird es nicht mehr werden."
-    },
-    {
-     "id": "morningbriefing-3d75712bc8",
-     "title": "Anleihen: Unternehmen leihen sich Rekordsummen",
-     "date": "2026-12-15T04:57:33.000Z",
-     "duration": 547,
-     "audio": "https://audio.podigee-cdn.net/2668386-m-1b612324e688198677119b4353a9d918.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2266-anleihen-unternehmen-leihen-sich-rekordsummen",
-     "desc": "Unternehmen werden im kommenden Jahr Anleihen in Rekordhöhe begeben. Vor allem eine Branche fragt Geld nach - und stellt den Schuldenmarkt auf eine Bewährungsprobe."
     }
    ]
   },
