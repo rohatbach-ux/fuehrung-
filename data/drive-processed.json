@@ -643,7 +643,7 @@
    "buch": "Marco De Micheli – Mitarbeitergespräche erfolgreich und sicher führen (bookboon, 1. Auflage 2015)",
    "status": "in_arbeit",
    "begonnen": "2026-12-15",
-   "zuletzt": "2026-12-21",
+   "zuletzt": "2026-12-23",
    "plan": [
     {
      "teil": 1,
@@ -679,7 +679,7 @@
      "teil": 6,
      "thema": "Feedback: sieben Wirkungen, sieben Regeln, selbstvertrauensstärkendes Feedback, Fehler, Feedback annehmen, Feedback von unten nach oben mit Fragen, Regeltafel",
      "kapitel": "9",
-     "impuls": null
+     "impuls": "drive-20261223-1"
     },
     {
      "teil": 7,
@@ -745,9 +745,9 @@
    "h": "884ec3941aa0",
    "titel": "Strategische Weichenstellung - Webinar_V1.0_Handout_oD.pdf",
    "buch": "DB Akademie – Strategische Weichenstellung für den eigenen Verantwortungsbereich, Live-Online-Session (Kurs-Handout, Stand April 2025)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-19",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-23",
    "plan": [
     {
      "teil": 1,
@@ -771,9 +771,10 @@
      "teil": 4,
      "thema": "Geschäftssystemanalyse am Beispiel eines Autoherstellers, Elemente der Lernkarten, fünf Transferfragen für den eigenen Bereich, Szenariostudie als Lektüre, Ablauf des Präsenzworkshops mit Positionierungs- und Geschäftssystemanalyse, Tandemreflexion und szenariobasierten Strategien",
      "kapitel": "Folien 21–29",
-     "impuls": null
+     "impuls": "drive-20261223-2"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-23"
   }
  ]
 }
