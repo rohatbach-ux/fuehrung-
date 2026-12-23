@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:42:32.608Z",
+ "updated": "2026-12-23T11:33:39.108Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-206f18087d",
+     "title": "Robotik-Start-Ups müssen 2027 liefern / KI-Boom ja, aber wo bleibt der Gewinn?",
+     "date": "2026-12-23T05:12:11.000Z",
+     "duration": 476,
+     "audio": "https://audio.podigee-cdn.net/2668392-m-a79eaa41c9211b9aed0855b998a5ee1f.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2272-robotik-start-ups-mussen-2027-liefern-ki-boom-ja-aber-wo-bleibt-der-gewinn",
+     "desc": "Deutschland spielt in der humanoiden Robotik vorn mit: Bei Agile Robots und Neura Robotics sind die Bücher voll. 2027 muss daraus der Schritt in die Werke werden."
+    },
+    {
      "id": "morningbriefing-d26e8529d0",
      "title": "Brüssel streitet, Peking plant",
      "date": "2026-12-22T05:02:26.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2668388-m-2ea9619365e88153001de7db604c1f08.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2268-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd",
      "desc": "Manuela Schwesig wird mit dem Langzeitfunktionär Hubertus Heil eine Doppelspitze der Sozialdemokraten bilden. Inhaltlich ist das keine überzeugende Lösung – machtpolitisch schon."
-    },
-    {
-     "id": "morningbriefing-c5295edefc",
-     "title": "Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
-     "date": "2026-12-16T05:02:37.000Z",
-     "duration": 560,
-     "audio": "https://audio.podigee-cdn.net/2668387-m-1665bb7743efcfa7cf97bea496340c1f.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2267-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems",
-     "desc": "Eine Expertenkommission schlägt 76 Punkte vor, um das Gesundheitssystem besser zu machen. Doch klar scheint auch: Günstiger wird es nicht mehr werden."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-de01190b13",
+     "title": "Best of IdeaCast: The Right Way to Form New Habits",
+     "date": "2026-12-22T11:04:21.000Z",
+     "duration": 1623,
+     "audio": "https://audio.hbr.org/ideacast/20261218151224_547146-BestofIdeaCast_TheRightWaytoFormNewHabits.mp3",
+     "link": "https://hbr.org/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
+     "desc": "In this classic episode from 2019, James Clear, entrepreneur and author, says that the way we go about trying to form new habits and break bad ones—at work or home—is all wrong. Many people, he says, focus on big goals without thinking about the small steps they need to take along the way. Just like saving money, habits accrue compound interest: when you do 1% more or different each day or week, it eventually leads to meaningful improvement. So if you’ve made a resolution for the new year or have an idea for how to propel your career forward at any time, these strategies will help. Clear is…"
+    },
     {
      "id": "ideacast-6bcf62993c",
      "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20261019101328_286459-WhenYouFeelEnvyTurnItIntoSomethingProductive.mp3",
      "link": "https://hbr.org/podcast/2026/10/when-you-feel-envy-turn-it-into-something-productive",
      "desc": "Envy can damage workplace relationships, fuel unhealthy competition, and leave employees feeling stuck. But it can also reveal what people want from their careers—and offer leaders an opportunity to turn rivalry into growth. That's according to executive coach Stacy Kim, who says there's a difference between destructive envy and a more constructive response that helps people learn from others. She shares a framework for understanding what envy is telling you, how to turn it into action, and how leaders can foster collaboration rather than competition on their teams. Kim is the author of Env…"
-    },
-    {
-     "id": "ideacast-e200228d14",
-     "title": "Why Great Teams Don’t Need to Like Each Other",
-     "date": "2026-10-13T11:06:48.000Z",
-     "duration": 1949,
-     "audio": "https://audio.hbr.org/ideacast/20261012152442_986082-WhyGreatTeamsDon_tNeedtoLikeEachOther.mp3",
-     "link": "https://hbr.org/podcast/2026/10/why-great-teams-dont-need-to-like-each-other",
-     "desc": "What makes a great team? It might have less to do with whether colleagues like one another and more to do with whether they’re aligned on a shared purpose. Organizational psychologist and Wharton professor Adam Grant says leaders can build stronger connections at work, foster productive conflict, and create cultures where people feel empowered to speak up. He explains why task cohesion matters more than social cohesion, how to turn differences into a competitive advantage, and why leaders should reward people who challenge the status quo; and also shares practical ways to rethink onboarding…"
     }
    ]
   }
