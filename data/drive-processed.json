@@ -695,7 +695,7 @@
    "buch": "Daniel Feigenbutz – Get Ready to Lead: Impulse für etablierte und zukünftige Führungskräfte (bookboon, 1. Auflage 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-12-18",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-24",
    "plan": [
     {
      "teil": 1,
@@ -725,7 +725,7 @@
      "teil": 5,
      "thema": "Vierzehn Werte von Aufrichtigkeit statt Authentizität bis Wertschätzung durch Dank statt Urteil, persönliche Top 3; schöne und unschöne Seiten der Führung: Gestaltungsspielraum, Netzwerk nach oben, Flurfunk, unangenehme Gespräche, Kündigungen, Allparteilichkeit",
      "kapitel": "5.3, 6",
-     "impuls": null
+     "impuls": "drive-20261224-2"
     },
     {
      "teil": 6,
@@ -775,6 +775,40 @@
     }
    ],
    "abgeschlossen": "2026-12-23"
+  },
+  {
+   "h": "32d617f60ade",
+   "titel": "Du als Motor der Führungskräfteentwicklung_24.10.2025.pdf",
+   "buch": "DB InfraGO – Entwickeln, fördern, stärken: Du als Motor der Führungskräfteentwicklung in deinem Team (Führungsimpuls, Oktober 2025)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Wofür Führungskräfteentwicklung und was die DB von leitenden Führungskräften erwartet: drei Ziele, Verantwortung der Führung für den Kompass, LFK-Anspruch je Rolle mit vier Fokusrollen (Coach, Ergebnismanager:in, Veränderer:in, Unternehmer:in), Coach-Rolle mit Praxisbeispielen für die Führung von BFK",
+     "kapitel": "Folien 1–13",
+     "impuls": "drive-20261224-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Was die DB von betrieblichen Führungskräften erwartet: BFK-Rollenzielbild mit je drei Ansprüchen pro Rolle, Fokusrollen Coach, Veränderer:in und Ergebnismanager:in mit Praxisbeispielen (Einarbeitung, Fehler- und Sicherheitskultur, Schichtrhythmus und Regelwerk, HR-Dashboard, Fehlzeitengespräche, sicherheitsrelevante Entscheidungen, Schlechtleistung)",
+     "kapitel": "Folien 14–18",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Über Entwicklung sprechen: drei Zeitpunkte (Onboarding nach dem Auswahlverfahren, regelmäßig im 1:1, jährlich im mPM-Gespräch), Feedback aus drei Perspektiven mit Stärkenkompass und Führungskompass, mPM-Gespräch als Rück- und Ausblick, Verhaltensbeispiele je Zielgruppe und Kompass-Prinzip mit Erläuterungen für BFK, Bericht und Lernstation",
+     "kapitel": "Folien 19–27",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Unterschiede in Leistung und Potenzial: Leistungs-Potenzial-Matrix nach Bittlingmaier mit Überflieger:innen, Stammspieler:innen, Bankdrücker:innen und verborgenen Talenten samt To-dos (Können oder Wollen, Gesundheit, Trennung); Angebote: DB Akademie, Wegweiser, BFK-Impulstag, Online- und Live-Kurse, Netzwerk und Prozessbegleitung; Rückblick auf die Reihe",
+     "kapitel": "Folien 28–42",
+     "impuls": null
+    }
+   ]
   }
  ]
 }
