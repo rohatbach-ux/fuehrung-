@@ -641,9 +641,9 @@
    "h": "23d235dfb3c8",
    "titel": "mitarbeitergesprache-erfolgreich-und-sicher-fuhren.pdf",
    "buch": "Marco De Micheli – Mitarbeitergespräche erfolgreich und sicher führen (bookboon, 1. Auflage 2015)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-15",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-25",
    "plan": [
     {
      "teil": 1,
@@ -685,9 +685,10 @@
      "teil": 7,
      "thema": "Synthese: Kernideen, Transfer in die Gesprächspraxis der Instandhaltung, offene Fragen",
      "kapitel": "gesamt",
-     "impuls": null
+     "impuls": "drive-20261225-1"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-25"
   },
   {
    "h": "d0d9a9c1e8d9",
@@ -782,7 +783,7 @@
    "buch": "DB InfraGO – Entwickeln, fördern, stärken: Du als Motor der Führungskräfteentwicklung in deinem Team (Führungsimpuls, Oktober 2025)",
    "status": "in_arbeit",
    "begonnen": "2026-12-24",
-   "zuletzt": "2026-12-24",
+   "zuletzt": "2026-12-25",
    "plan": [
     {
      "teil": 1,
@@ -794,7 +795,7 @@
      "teil": 2,
      "thema": "Was die DB von betrieblichen Führungskräften erwartet: BFK-Rollenzielbild mit je drei Ansprüchen pro Rolle, Fokusrollen Coach, Veränderer:in und Ergebnismanager:in mit Praxisbeispielen (Einarbeitung, Fehler- und Sicherheitskultur, Schichtrhythmus und Regelwerk, HR-Dashboard, Fehlzeitengespräche, sicherheitsrelevante Entscheidungen, Schlechtleistung)",
      "kapitel": "Folien 14–18",
-     "impuls": null
+     "impuls": "drive-20261225-2"
     },
     {
      "teil": 3,
