@@ -696,7 +696,7 @@
    "buch": "Daniel Feigenbutz – Get Ready to Lead: Impulse für etablierte und zukünftige Führungskräfte (bookboon, 1. Auflage 2019)",
    "status": "in_arbeit",
    "begonnen": "2026-12-18",
-   "zuletzt": "2026-12-24",
+   "zuletzt": "2026-12-26",
    "plan": [
     {
      "teil": 1,
@@ -732,7 +732,7 @@
      "teil": 6,
      "thema": "Vorbereitet sein und die ersten 100 Tage: Haltung klären, keine Best-Practice-Rezepte, Weiterentwicklung mit acht Unterstützungsquellen (Mitarbeitende, Kollegen, Literatur, Mentoring, Seminare, Coaching, Therapie, Freunde und Familie); Augenhöhe, vermeiden (Statusgehabe, schnelle Veränderungen, vorschnelle Zusagen), tun (Stabilität, erstes Teammeeting, Einzelgespräche zu Erwartungen und Grenzen, Stellvertretung, Selbstfürsorge); Fazit und Literaturliste",
      "kapitel": "7–10",
-     "impuls": null
+     "impuls": "drive-20261226-2"
     },
     {
      "teil": 7,
@@ -807,6 +807,58 @@
      "teil": 4,
      "thema": "Unterschiede in Leistung und Potenzial: Leistungs-Potenzial-Matrix nach Bittlingmaier mit Überflieger:innen, Stammspieler:innen, Bankdrücker:innen und verborgenen Talenten samt To-dos (Können oder Wollen, Gesundheit, Trennung); Angebote: DB Akademie, Wegweiser, BFK-Impulstag, Online- und Live-Kurse, Netzwerk und Prozessbegleitung; Rückblick auf die Reihe",
      "kapitel": "Folien 28–42",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "7f1a890741a3",
+   "titel": "okr-objectives-key-results-fhren-mit-zielen.pdf",
+   "buch": "Dagmar Groß-Böker – OKR (Objectives & Key Results) Führen mit Zielen: Raus aus der Komfortzone für mehr Agilität und Wertschöpfung (bookboon, 1. Auflage 2020)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Warum OKR: VUKA mit kompliziert vs. komplex, New Work nach Bergmann, agiles Mindset mit Manifest, Prinzipien, Werten und vier Fragen zu „ein bisschen agiler“; MbO nach Drucker vs. OKR (Tabelle), Herkunft Grove und Doerr; Leitbild aus Vision, Mission, Purpose, Werten und OKR-Architektur mit drei Zeithorizonten",
+     "kapitel": "2–4.2",
+     "impuls": "drive-20261226-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Objectives und Key Results formulieren: sechs Kriterien für Objectives (qualitativ, ambitioniert, inspirierend, in einem Zyklus umsetzbar, beeinflussbar, Business Value), fünf für Key Results (messbar, spezifisch, ambitioniert, committed, terminiert), Laufbeispiel vom Marathon zum Ironman, Checklisten aus Abb. 7 und Anhang 9.2, Mengenregeln",
+     "kapitel": "4.3–4.4, 9.2",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Der OKR-Zyklus: Planning top-down, Team-Plannings, Alignment vertikal und horizontal, Refinement, Weekly mit fünf Fragen, Review mit verpflichtenden und erstrebenswerten OKRs, Fortschritt in Prozent und Ergebnis 0 bis 1 mit Kundenkontakt-Beispiel, drei Entscheidungen, Retrospektive mit Vegas-Regel und drei Fragen, Dokumentation",
+     "kapitel": "4.5",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Der OKR-Coach: Servant Leader ohne disziplinarische Rolle; Experte, Coach, Facilitator, Prozesswächter, Change Agent; Sanddünen-Effekt, Umgang mit Hindernissen, Coach-Team, Ausbildung und Zeitaufwand von 5 bis 25 Prozent",
+     "kapitel": "4.6",
+     "impuls": null
+    },
+    {
+     "teil": 5,
+     "thema": "OKR und Veränderung: Change-Team und Stakeholder-Analyse mit sechs Fragen, sachlicher und persönlicher Widerstand (Bremser, Skeptiker, Gegner), Veränderungskurve mit Interventionen je Phase (Anhang 9.1), Symptome nach Doppler und Lauterburg, Muss-Kann-Will mit neun Fragen, Kotters acht Phasen auf OKR übertragen",
+     "kapitel": "4.7, 9.1",
+     "impuls": null
+    },
+    {
+     "teil": 6,
+     "thema": "Stolperfallen und Einführung: zehn häufigste Fehler (Transparenz, Coach, Fokus, nur top-down, KPI als OKR, Tagesgeschäft, ohne Vision, Disziplin, Topmanagement, Change), Roadmap einer Einführung, Start aus einzelnen Teams, sechs Reifefragen, Ausblick",
+     "kapitel": "4.8, 5, 6",
+     "impuls": null
+    },
+    {
+     "teil": 7,
+     "thema": "Synthese: Kernideen, ob und wie OKR in einer Instandhaltung mit Regelwerk und Tagesgeschäft passt, Abgleich mit Strategischer Weichenstellung und Tyranny of Metrics, offene Fragen",
+     "kapitel": "gesamt",
      "impuls": null
     }
    ]
