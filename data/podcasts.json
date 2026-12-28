@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:33:39.108Z",
+ "updated": "2026-12-28T13:15:50.680Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-84f9ea1d53",
+     "title": "Mehr Produktion, weniger Jobs / Trump droht, Kuba trotzt",
+     "date": "2026-12-28T05:09:28.000Z",
+     "duration": 525,
+     "audio": "https://audio.podigee-cdn.net/2668404-m-59bc59191a63cfd803d7d3874b4d9a17.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2273-neue-episode-28-12",
+     "desc": "Der Maschinen- und Anlagenbau und die Elektroindustrie spüren Rückenwind – genauso wie der Luft- und Raumfahrzeugbau und der Groß- und Außenhandel. Bei den Arbeitsplätzen sieht es Schlechter aus"
+    },
+    {
      "id": "morningbriefing-206f18087d",
      "title": "Robotik-Start-Ups müssen 2027 liefern / KI-Boom ja, aber wo bleibt der Gewinn?",
      "date": "2026-12-23T05:12:11.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2668389-m-68873da6cf2c82c49b06c3bc8a2d0abb.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2269-industrie-die-wut-des-martin-herrenknecht-usa-der-machtverlust-des-donald-trump",
      "desc": "Nirgends wird der Reformstau der Bundesregierung so deutlich sichtbar wie in der mittelständischen Industrie. Eine einfache Rechnung macht vor, warum Deutschland den Anschluss verliert."
-    },
-    {
-     "id": "morningbriefing-2b75c98de0",
-     "title": "Das Problem des Kanzlers ist jetzt die SPD, nicht die AfD",
-     "date": "2026-12-17T04:54:11.000Z",
-     "duration": 531,
-     "audio": "https://audio.podigee-cdn.net/2668388-m-2ea9619365e88153001de7db604c1f08.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2268-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd",
-     "desc": "Manuela Schwesig wird mit dem Langzeitfunktionär Hubertus Heil eine Doppelspitze der Sozialdemokraten bilden. Inhaltlich ist das keine überzeugende Lösung – machtpolitisch schon."
     }
    ]
   },
