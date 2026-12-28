@@ -694,9 +694,9 @@
    "h": "d0d9a9c1e8d9",
    "titel": "get-ready-to-lead-impulse.pdf",
    "buch": "Daniel Feigenbutz – Get Ready to Lead: Impulse für etablierte und zukünftige Führungskräfte (bookboon, 1. Auflage 2019)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-18",
-   "zuletzt": "2026-12-26",
+   "zuletzt": "2026-12-28",
    "plan": [
     {
      "teil": 1,
@@ -738,9 +738,10 @@
      "teil": 7,
      "thema": "Synthese: Kernideen, Transfer in den Start als Leiter der Instandhaltung, Abgleich mit den anderen Reihen, offene Fragen",
      "kapitel": "gesamt",
-     "impuls": null
+     "impuls": "drive-20261228-1"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-28"
   },
   {
    "h": "884ec3941aa0",
@@ -781,9 +782,9 @@
    "h": "32d617f60ade",
    "titel": "Du als Motor der Führungskräfteentwicklung_24.10.2025.pdf",
    "buch": "DB InfraGO – Entwickeln, fördern, stärken: Du als Motor der Führungskräfteentwicklung in deinem Team (Führungsimpuls, Oktober 2025)",
-   "status": "in_arbeit",
+   "status": "fertig",
    "begonnen": "2026-12-24",
-   "zuletzt": "2026-12-27",
+   "zuletzt": "2026-12-28",
    "plan": [
     {
      "teil": 1,
@@ -807,9 +808,10 @@
      "teil": 4,
      "thema": "Unterschiede in Leistung und Potenzial: Leistungs-Potenzial-Matrix nach Bittlingmaier mit Überflieger:innen, Stammspieler:innen, Bankdrücker:innen und verborgenen Talenten samt To-dos (Können oder Wollen, Gesundheit, Trennung); Angebote: DB Akademie, Wegweiser, BFK-Impulstag, Online- und Live-Kurse, Netzwerk und Prozessbegleitung; Rückblick auf die Reihe",
      "kapitel": "Folien 28–42",
-     "impuls": null
+     "impuls": "drive-20261228-2"
     }
-   ]
+   ],
+   "abgeschlossen": "2026-12-28"
   },
   {
    "h": "7f1a890741a3",
