@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:15:50.680Z",
+ "updated": "2026-12-29T12:41:11.608Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-a96fc344b0",
+     "title": "Droht Kuba der nächste Angriff? / Kuba: Ein Freibrief für Moskau und Peking?",
+     "date": "2026-12-29T05:21:06.000Z",
+     "duration": 554,
+     "audio": "https://audio.podigee-cdn.net/2668405-m-42248892f1525c4d4fd130ac7afc3751.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2274-droht-kuba-der-nachste-angriff-kuba-ein-freibrief-fur-moskau-und-peking",
+     "desc": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen."
+    },
+    {
      "id": "morningbriefing-84f9ea1d53",
      "title": "Mehr Produktion, weniger Jobs / Trump droht, Kuba trotzt",
      "date": "2026-12-28T05:09:28.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2668390-m-31d8b6f60e1ac25fde0878d7d4787192.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2270-ol-und-gas-fast-ein-drittel-billiger-koalition-streit-uber-afd-verbot",
      "desc": "Monatelang herrschte Sorge mit Blick auf die Versorgungslage in diesem Winter. Jetzt sind Öl und Gas fast um ein Drittel billiger."
-    },
-    {
-     "id": "morningbriefing-9ab7ae2695",
-     "title": "Industrie: Die Wut des Martin Herrenknecht / USA: Der Machtverlust des Donald Trump",
-     "date": "2026-12-18T04:54:06.000Z",
-     "duration": 508,
-     "audio": "https://audio.podigee-cdn.net/2668389-m-68873da6cf2c82c49b06c3bc8a2d0abb.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2269-industrie-die-wut-des-martin-herrenknecht-usa-der-machtverlust-des-donald-trump",
-     "desc": "Nirgends wird der Reformstau der Bundesregierung so deutlich sichtbar wie in der mittelständischen Industrie. Eine einfache Rechnung macht vor, warum Deutschland den Anschluss verliert."
     }
    ]
   },
@@ -1189,6 +1189,15 @@
    "link": "https://hbr.org/podcasts/ideacast",
    "feed": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
    "episodes": [
+    {
+     "id": "ideacast-10b00cf953",
+     "title": "The Conversations Leaders Need to Keep Having in 2027",
+     "date": "2026-12-29T11:04:03.000Z",
+     "duration": 1562,
+     "audio": "https://audio.hbr.org/ideacast/20261222102609_748446-TheConversationsLeadersNeedtoKeepHavingin2027.mp3",
+     "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
+     "desc": "As 2026 comes to a close, IdeaCast co-hosts Alison Beard and Adi Ignatius revisit some of their most insightful interviews of the year and reflect on what those conversations reveal about the issues leaders will face in 2027. From AI to geopolitics, navigating change to finding optimism, they talk about the events and changes shaping business today, resurface key ideas from former guests, and preview what to expect in the coming year. Their resolution? To keep helping listeners make sense of their toughest challenges and become the best leaders they can be."
+    },
     {
      "id": "ideacast-de01190b13",
      "title": "Best of IdeaCast: The Right Way to Form New Habits",
@@ -1314,15 +1323,6 @@
      "audio": "https://audio.hbr.org/ideacast/20261023142429_262374-StayingPrincipledinaTimeofUncertainty.mp3",
      "link": "https://hbr.org/podcast/2026/10/staying-principled-in-a-time-of-uncertainty",
      "desc": "How do you lead through a crisis, build an innovative company, and prepare an organization for long-term success? For Kenneth Chenault, former CEO of American Express and current chairman at General Catalyst, effective leadership starts with two responsibilities: defining reality and giving people hope. Chenault, who led Amex from 2001 to 2018, navigated the company through 9/11 and the 2008 financial crisis and shares the leadership principles and practices that helped him steer the company through uncertainty, foster innovation, and build a culture of accountability. Chenault explains how…"
-    },
-    {
-     "id": "ideacast-a6cbff35f3",
-     "title": "When You Feel Envy, Turn It Into Something Productive",
-     "date": "2026-10-20T11:09:31.000Z",
-     "duration": 1742,
-     "audio": "https://audio.hbr.org/ideacast/20261019101328_286459-WhenYouFeelEnvyTurnItIntoSomethingProductive.mp3",
-     "link": "https://hbr.org/podcast/2026/10/when-you-feel-envy-turn-it-into-something-productive",
-     "desc": "Envy can damage workplace relationships, fuel unhealthy competition, and leave employees feeling stuck. But it can also reveal what people want from their careers—and offer leaders an opportunity to turn rivalry into growth. That's according to executive coach Stacy Kim, who says there's a difference between destructive envy and a more constructive response that helps people learn from others. She shares a framework for understanding what envy is telling you, how to turn it into action, and how leaders can foster collaboration rather than competition on their teams. Kim is the author of Env…"
     }
    ]
   }
