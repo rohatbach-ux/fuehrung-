@@ -819,7 +819,7 @@
    "buch": "Dagmar Groß-Böker – OKR (Objectives & Key Results) Führen mit Zielen: Raus aus der Komfortzone für mehr Agilität und Wertschöpfung (bookboon, 1. Auflage 2020)",
    "status": "in_arbeit",
    "begonnen": "2026-12-26",
-   "zuletzt": "2026-12-27",
+   "zuletzt": "2026-12-29",
    "plan": [
     {
      "teil": 1,
@@ -837,7 +837,7 @@
      "teil": 3,
      "thema": "Der OKR-Zyklus: Planning top-down, Team-Plannings, Alignment vertikal und horizontal, Refinement, Weekly mit fünf Fragen, Review mit verpflichtenden und erstrebenswerten OKRs, Fortschritt in Prozent und Ergebnis 0 bis 1 mit Kundenkontakt-Beispiel, drei Entscheidungen, Retrospektive mit Vegas-Regel und drei Fragen, Dokumentation",
      "kapitel": "4.5",
-     "impuls": null
+     "impuls": "drive-20261229-2"
     },
     {
      "teil": 4,
@@ -861,6 +861,40 @@
      "teil": 7,
      "thema": "Synthese: Kernideen, ob und wie OKR in einer Instandhaltung mit Regelwerk und Tagesgeschäft passt, Abgleich mit Strategischer Weichenstellung und Tyranny of Metrics, offene Fragen",
      "kapitel": "gesamt",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "3ec3f241b6c6",
+   "titel": "Doku_Impuls-ChangeLeadershipNeuorganisation.pdf",
+   "buch": "DB InfraGO – Change Leadership in Neuorganisationsprozessen: Orientierung geben, wenn alles in Bewegung ist (Führungsimpuls, November 2026)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Wozu Change Leadership: sieben Change-Dimensionen (Produkte & Services, Führung & Kultur, Orientierung & Regulation, Kompetenzen, Prozesse & Methoden, Verantwortung & Struktur, Orte & Räume), sechs Anlässe, in denen Neuorganisation konkret wird, House of Change nach Janssen mit vier Zimmern, Commitment-Kurve mit fünf Stufen und vier Gruppen, Aufgaben eines Change Leaders",
+     "kapitel": "Folien 1–11",
+     "impuls": "drive-20261229-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Doppelte Betroffenheit und Selbstführung: Spannungsfeld zwischen eigener Betroffenheit und geforderter Rolle, acht Schritte der Selbstführung (Betroffenheit anerkennen bis Handlungsspielräume finden), Modell von der Selbstführung über Rolle und Vorbild zur Mitarbeiterführung, wer helfen kann",
+     "kapitel": "Folien 12–15",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Fallbeispiel neue Schnittstellen und Hebel Kennen: Ausgangslage zweier Teams, Change-Würfel C-H-A-N-G-E, Führungskoalition mit Kennenlernen und sechs Klärungsfragen, vier Hebel Kennen, Wollen, Können, Sollen, Informationskanäle und Botschaften nach Warum, Was und Wie",
+     "kapitel": "Folien 16–23",
+     "impuls": null
+    },
+    {
+     "teil": 4,
+     "thema": "Hebel Wollen und Workshops: SCARF-Modell nach David Rock, Widerstand nutzen mit Promotoren, Skeptikern, Bremsern und Gegnern, Schnittstellen-Workshop und gemeinsamer Strategietag, Prozessbegleitung, Lernangebote, Rückblick auf die Reihe",
+     "kapitel": "Folien 24–33",
      "impuls": null
     }
    ]
