@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:41:11.608Z",
+ "updated": "2026-12-30T11:56:50.967Z",
  "podcasts": [
   {
    "id": "souveraen",
@@ -1132,6 +1132,15 @@
    "feed": "https://handelsblatt-morningbriefing.podigee.io/feed/mp3",
    "episodes": [
     {
+     "id": "morningbriefing-abd9366a74",
+     "title": "Reformstau mit Ansage / Wie Chefs Zeit gewinnen",
+     "date": "2026-12-30T04:54:27.000Z",
+     "duration": 477,
+     "audio": "https://audio.podigee-cdn.net/2668406-m-ffae37d6dae7717fa6ce00446c620a86.mp3?source=feed",
+     "link": "https://handelsblatt-morningbriefing.podigee.io/2275-reformstau-mit-ansage-wie-chefs-zeit-gewinnen",
+     "desc": "Von der Renten- bis zur Steuerreform: Viele alte, neue Probleme warten auf den Kanzler im neuen Jahr. Die Lösungen werden deutlich komplizierter."
+    },
+    {
      "id": "morningbriefing-a96fc344b0",
      "title": "Droht Kuba der nächste Angriff? / Kuba: Ein Freibrief für Moskau und Peking?",
      "date": "2026-12-29T05:21:06.000Z",
@@ -1166,15 +1175,6 @@
      "audio": "https://audio.podigee-cdn.net/2668391-m-936eaea0a61d3cb14b57014da12f4263.mp3?source=feed",
      "link": "https://handelsblatt-morningbriefing.podigee.io/2271-brussel-streitet-peking-plant",
      "desc": "Die EU-Staaten streiten weiter um Made-in-Europe-Regeln. China baut dagegen gezielt Weltmarktführer auf. Bei Windturbinen kommen heute schon 80 Prozent der weltweit neu installierten Anlagen aus China."
-    },
-    {
-     "id": "morningbriefing-497d30c5eb",
-     "title": "Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
-     "date": "2026-12-21T04:42:28.000Z",
-     "duration": 432,
-     "audio": "https://audio.podigee-cdn.net/2668390-m-31d8b6f60e1ac25fde0878d7d4787192.mp3?source=feed",
-     "link": "https://handelsblatt-morningbriefing.podigee.io/2270-ol-und-gas-fast-ein-drittel-billiger-koalition-streit-uber-afd-verbot",
-     "desc": "Monatelang herrschte Sorge mit Blick auf die Versorgungslage in diesem Winter. Jetzt sind Öl und Gas fast um ein Drittel billiger."
     }
    ]
   },
