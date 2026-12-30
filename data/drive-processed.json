@@ -819,7 +819,7 @@
    "buch": "Dagmar Groß-Böker – OKR (Objectives & Key Results) Führen mit Zielen: Raus aus der Komfortzone für mehr Agilität und Wertschöpfung (bookboon, 1. Auflage 2020)",
    "status": "in_arbeit",
    "begonnen": "2026-12-26",
-   "zuletzt": "2026-12-29",
+   "zuletzt": "2026-12-30",
    "plan": [
     {
      "teil": 1,
@@ -843,7 +843,7 @@
      "teil": 4,
      "thema": "Der OKR-Coach: Servant Leader ohne disziplinarische Rolle; Experte, Coach, Facilitator, Prozesswächter, Change Agent; Sanddünen-Effekt, Umgang mit Hindernissen, Coach-Team, Ausbildung und Zeitaufwand von 5 bis 25 Prozent",
      "kapitel": "4.6",
-     "impuls": null
+     "impuls": "drive-20261230-2"
     },
     {
      "teil": 5,
@@ -895,6 +895,34 @@
      "teil": 4,
      "thema": "Hebel Wollen und Workshops: SCARF-Modell nach David Rock, Widerstand nutzen mit Promotoren, Skeptikern, Bremsern und Gegnern, Schnittstellen-Workshop und gemeinsamer Strategietag, Prozessbegleitung, Lernangebote, Rückblick auf die Reihe",
      "kapitel": "Folien 24–33",
+     "impuls": null
+    }
+   ]
+  },
+  {
+   "h": "b85ca21b1cad",
+   "titel": "Führungsimpulse_Berrufsausbildung_2026.pdf",
+   "buch": "DB InfraGO – Berufsausbildung wirksam gestalten: Ausbildungsqualität nachhaltig sichern (Führungsimpuls, November 2026)",
+   "status": "in_arbeit",
+   "begonnen": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "plan": [
+    {
+     "teil": 1,
+     "thema": "Warum Ausbildung Führungsaufmerksamkeit braucht und Investition: Herausforderungen und fünf Führungshebel, Sommerprüfungen 2026 mit Bestehensquoten je Beruf (InfraGO 76 Prozent, Eib ZVS, Gleisbau, Betriebstechnik), Kostenblöcke, Zeitstrahl von Bedarfsmeldung bis Übernahme, Nutzen als Fachkräftesicherung",
+     "kapitel": "Folien 1–7",
+     "impuls": "drive-20261230-1"
+    },
+    {
+     "teil": 2,
+     "thema": "Leitplanken und Betreuungskonzept: gesetzliche, tarifliche und betriebliche Vorgaben (BBiG, JArbSchG, BetrVG, NachwuchskräfteTV, Konzernbetriebsvereinbarung), Übernahmegrundsatz, Konzern- und InfraGO-Betreuungskonzept mit Rollen (disziplinarische Führungskraft, NGK, AFK, FaBe, AFV, VP) und Zuordnung in der Instandhaltung",
+     "kapitel": "Folien 8–11",
+     "impuls": null
+    },
+    {
+     "teil": 3,
+     "thema": "Rolle der Führungskraft und Alltag: realistische Planung, gute Praxiseinsätze, Schutz der Betreuungsressourcen, früher Blick auf Übernahme und Bindung, Bedürfnisse der Nachwuchskräfte nach dem Bildungsbericht 2026, fünf Impulse für den Führungsalltag, das Wichtigste in Kürze, Angebote",
+     "kapitel": "Folien 12–18",
      "impuls": null
     }
    ]
