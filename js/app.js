@@ -45,7 +45,7 @@ function save() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { toast("Speichern nicht möglich"); }
 }
 
-const ui = { tab: "heute", lern: "module", inbox: "neu", feed: "alle", pod: "alle", journal: "experimente" };
+const ui = { tab: "heute", lern: "module", inbox: "neu", feed: "alle", pod: "alle", journal: "experimente", zfQ: "", zfMod: "", zfSt: "alle" };
 let podData = null; // geladene data/podcasts.json
 let rxData = null;  // geladene data/impulse.json (tägliche Recherche)
 let zfData = null;  // data/zusammenfassungen.json
@@ -806,8 +806,9 @@ function openSummary(id, opts = {}) {
       ${(k.aussagen || []).length ? `<ol class="zf-aussagen">${k.aussagen.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}
       ${k.original ? `<p class="zf-original"><b>📕 Lohnt das Original?</b> ${esc(k.original)}</p>` : ""}
     </div>
-    <details class="zf-tier" ${k.aussagen ? "" : "open"}><summary><b>🧭 Tiefe 2 · Kapitel für Kapitel</b> <span class="src">⏱ ${zfMinutes(z)} Min</span></summary>
-      <div class="zf-text">${md(z.text, em)}</div></details>
+    <div class="zf-tier zf-t2">
+      <div class="zf-tier-h">🧭 Tiefe 2 · Kapitel für Kapitel <span class="src">⏱ ${zfMinutes(z)} Min</span></div>
+      <div class="zf-text">${md(z.text, em)}</div></div>
     ${z.werkzeuge ? `<details class="zf-tier"><summary><b>🧰 Tiefe 3 · Werkzeugkasten</b> <span class="src">Modelle, Listen, Belege</span></summary>
       <div class="zf-text">${md(z.werkzeuge, em)}</div></details>` : ""}
     ${cards ? `<details class="zf-tier"><summary><b>🃏 ${cards} Lernkarten</b> <span class="src">laufen in deiner Wiederholung</span></summary>
@@ -912,8 +913,16 @@ function renderInbox() {
         : card(b.items[0])).join("") : `<div class="empty">Alles gelesen. 🎉</div>`);
   }
   if (ui.feed === "zf") {
-    const zs = [...(zfData?.items || [])].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    return head + (zs.length ? zs.map(zfCard).join("") : `<div class="empty">Die Zusammenfassungen entstehen einmal pro Woche für neue Bücher in deinem Drive-Ordner.</div>`);
+    const all = zfData?.items || [];
+    if (!all.length) return head + `<div class="empty">Die Zusammenfassungen entstehen einmal pro Woche für neue Bücher in deinem Drive-Ordner.</div>`;
+    const mods = MODULES.filter((m) => all.some((z) => z.modul === m.id));
+    const cnt = (f) => all.filter(f).length;
+    const st = [["alle", "Alle"], ["offen", `Offen (${cnt((z) => !isDone(`zf:${z.id}`))})`], ["gelesen", `✓ Gelesen (${cnt((z) => isDone(`zf:${z.id}`))})`]];
+    return head + `
+      <input type="search" id="zf-q" class="zf-search" placeholder="🔍 Buch, Autor:in oder Stichwort" value="${esc(ui.zfQ)}" aria-label="Zusammenfassungen durchsuchen" autocomplete="off">
+      <div class="chips sub">${st.map(([k, l]) => `<button data-act="zf-st" data-k="${k}" aria-pressed="${ui.zfSt === k}">${l}</button>`).join("")}</div>
+      <div class="chips sub"><button data-act="zf-mod" data-k="" aria-pressed="${!ui.zfMod}">Alle Themen</button>${mods.map((m) => `<button data-act="zf-mod" data-k="${m.id}" aria-pressed="${ui.zfMod === m.id}">${m.icon} ${esc(m.title)} (${cnt((z) => z.modul === m.id)})</button>`).join("")}</div>
+      <div id="zf-list">${zfListHtml()}</div>`;
   }
   let list = items;
   if (ui.feed === "neu") list = items.filter((x) => !isRead(x));
@@ -928,6 +937,28 @@ function renderInbox() {
     : ui.feed === "buecher" ? "Jeden Morgen kommt ein Teil aus deiner Leseliste – zusammengestellt aus öffentlichen Quellen zum Buch." : "Hier ist noch nichts.";
   return head + (list.length ? list.map(feedCard).join("") : `<div class="empty">${empty}</div>`) +
     (rxData?.updated ? `<p class="hint">Recherche zuletzt aktualisiert: ${new Date(rxData.updated).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })} <button class="btn ghost small" data-act="rx-reload">↻</button></p>` : "");
+}
+
+// Filter der Gesamt-Zusammenfassungen: Suche (Titel, Autor:in, Buchreihe, Kernthese, Text), Thema und Lesestand
+const zfNorm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss");
+function zfFiltered() {
+  const words = zfNorm(ui.zfQ).split(/\s+/).filter(Boolean);
+  return [...(zfData?.items || [])]
+    .filter((z) => !ui.zfMod || z.modul === ui.zfMod)
+    .filter((z) => ui.zfSt === "alle" || (ui.zfSt === "gelesen") === isDone(`zf:${z.id}`))
+    .filter((z) => {
+      if (!words.length) return true;
+      const hay = zfNorm([z.titel, z.autoren, z.reihe, z.verlag, z.jahr, z.kernthese, ...(z.kern?.aussagen || []), z.text].join(" "));
+      return words.every((w) => hay.includes(w));
+    })
+    .sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.titel.localeCompare(b.titel, "de"));
+}
+function zfListHtml() {
+  const zs = zfFiltered();
+  const total = (zfData?.items || []).length;
+  const reset = ui.zfQ || ui.zfMod || ui.zfSt !== "alle" ? ` <button class="btn ghost small" data-act="zf-reset">Filter zurücksetzen</button>` : "";
+  return `<p class="hint">${zs.length === total ? `${total} Zusammenfassungen` : `${zs.length} von ${total} Zusammenfassungen`}${reset}</p>`
+    + (zs.length ? zs.map(zfCard).join("") : `<div class="empty">Keine Zusammenfassung passt zu diesem Filter.</div>`);
 }
 
 function openProjectHelp() {
@@ -1772,6 +1803,13 @@ audio.addEventListener("ended", () => {
   if (state.current) { (state.listen[state.current] ||= {}).done = true; save(); }
   renderPlayer(); render(); toast("Folge zu Ende – 📍 Merker gesetzt?");
 });
+// Suche in den Zusammenfassungen: nur die Liste neu zeichnen, damit das Eingabefeld den Fokus behält
+document.addEventListener("input", (ev) => {
+  if (ev.target?.id !== "zf-q") return;
+  ui.zfQ = ev.target.value;
+  const list = document.getElementById("zf-list");
+  if (list) list.innerHTML = zfListHtml();
+});
 document.addEventListener("visibilitychange", () => { if (document.hidden) persistPos(true); });
 
 function renderPlayer() {
@@ -2055,6 +2093,9 @@ document.addEventListener("click", async (ev) => {
     case "card-rate": rateCard(el.dataset.ok === "1"); break;
     case "inbox-filter": ui.inbox = el.dataset.k; render(); break;
     case "feed-filter": ui.feed = el.dataset.k; render(); break;
+    case "zf-st": ui.zfSt = el.dataset.k; render(); break;
+    case "zf-mod": ui.zfMod = el.dataset.k; render(); break;
+    case "zf-reset": ui.zfQ = ""; ui.zfMod = ""; ui.zfSt = "alle"; render(); break;
     case "stack": ui.tab = "inbox"; ui.feed = "offen"; render(); window.scrollTo(0, 0); break;
     case "done-toggle": {
       const k = el.dataset.k; state.done ||= {};

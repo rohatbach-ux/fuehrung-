@@ -286,3 +286,5 @@ body.has-player.player-compact .toast { bottom: calc(140px + env(safe-area-inset
 .tag.t-started { background: var(--gold-soft); color: var(--gold); }
 .done-btn { margin: 12px 0 4px; }
 .done-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 4px; }
+input.zf-search { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--card); margin: 0 0 8px; font: inherit; color: inherit; -webkit-appearance: none; appearance: none; }
+.zf-t2 .zf-tier-h .src { text-transform: none; letter-spacing: 0; font-weight: 400; }
